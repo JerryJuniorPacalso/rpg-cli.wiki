@@ -97,14 +97,14 @@ Welcome to the rpg-cli wiki!
     end
     ~~~
 
-1. * Notes
+1. **Notes**
 
     Annotations explaining logic.
 
     Example:
     * note right of Scene: render UI
 
-1. * Destroy marker (X)
+1. **Destroy marker (X)**
 
     Shows object termination.
 
