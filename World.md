@@ -9,3 +9,4 @@
  - Diamond - Crystal
  - Black circle - Energy of crystal
  - Violet circle - monster area
+ - Blue lines - river
