@@ -5,6 +5,7 @@
 
  - Brown - landmass
  - Square - Town
- - Circle - Port
+ - Blue Circle - Port
  - Diamond - Crystal
- - Surrounging Circle of crystal - Energy
+ - Black circle - Energy of crystal
+ - Violet circle - monster area
