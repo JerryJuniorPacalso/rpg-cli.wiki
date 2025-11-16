@@ -1,4 +1,4 @@
-[text](https://github.com/user-attachments/assets/b3af0b20-c7a1-4d0c-819c-2fe5a63d7974)
+[Draft World Map](https://github.com/user-attachments/assets/b3af0b20-c7a1-4d0c-819c-2fe5a63d7974)
 
 <img width="978" height="886" alt="Draft World Map" src="https://github.com/user-attachments/assets/b3af0b20-c7a1-4d0c-819c-2fe5a63d7974" />
 
