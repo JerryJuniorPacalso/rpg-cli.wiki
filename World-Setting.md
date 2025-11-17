@@ -666,3 +666,121 @@ Winter requires **high-calorie, protein-heavy meals** for warmth, energy, and lo
 | Winter | Cold & endurance        | Moonroot, Nightcorn, Shadowleaf, Frostcap     | Nightfish, Duskworm, Shadowbird eggs, Large Beast Meat  | Moonroot & Frostcap Stew w/ Nightbeast, Gloomberry Meat Loaf    | High-calorie protein sustains long night shifts |
 
 ---
+
+# 🌗 **Umbrakine Diet System – Balancing Solara & Noctis Energy**
+
+## **Core Principles**
+
+1. **Dual-Attuned Physiology**
+
+   * Umbrakine carry traces of both Solara and Noctis energies.
+   * Their bodies tolerate both diets but need balance to prevent **attunement drift**.
+
+2. **Energy Stabilization**
+
+   * Umbrakine act as **buffers** during crystal maintenance.
+   * Their diet helps **regulate Solara and Noctis energy**, both for themselves and indirectly for visitors (Solari/Noctari).
+
+3. **Flexible Metabolism**
+
+   * Can consume high-protein, high-carbohydrate, or neutralized meals.
+   * Meals can be adjusted for season, climate, and task intensity.
+
+---
+
+# 🌱 **1. Seasonal Umbrakine Diet**
+
+### **Spring – Balanced Renewal**
+
+* **Crops:** Moonroot sprouts, Brightberry sprouts, Glowroot, Shadowleaf
+* **Proteins:** Nightfish, Solarfish, Duskworm larvae, Sunbird eggs
+* **Meals:**
+
+  * **Dual Stew:** Moonroot + Glowroot + Nightfish + Sunbird eggs
+  * **Gloomberry & Brightberry Porridge** – energy and attunement stabilizer
+  * **Mixed Leaf Salad** – cooling for spring warmth
+
+**Effect:** Restores mild attunement imbalances; prepares body for active season.
+
+---
+
+### **Summer – High Sun & Light**
+
+* **Crops:** Sunmelon, Shadowmelon, Daybarley, Nightcorn, Solarfruit, Umbrafungus
+* **Proteins:** Deepwater Nightfish, Solarfish, Shadowbird eggs, Light/Shadow Herbivore Cuts
+* **Meals:**
+
+  * **Cooling Dual Salad:** Sunmelon + Shadowmelon + Nightcorn + Solarfruit
+  * **Mixed Stew:** Umbrafungus + Glowroot + Nightfish + Sunbird eggs
+  * **Crystal-Infused Tea** – stabilizes attunement under high Solara exposure
+
+**Effect:** Prevents overheating while retaining Noctis resonance; maintains stamina.
+
+---
+
+### **Fall – Harvest & Preservation**
+
+* **Crops:** Nightcorn, Daybarley, Moonroot tubers, Radiant squash, Glowroot
+* **Proteins:** Duskworm larvae, Shadowbird eggs, Dayboar cuts, Nightbeast preserved meat
+* **Meals:**
+
+  * **Mixed Harvest Stew:** Glowroot + Moonroot + preserved meat
+  * **Dual Grain Porridge:** Daybarley + Nightcorn
+  * **Gloomberry & Brightberry Jam with Nut Loaf**
+
+**Effect:** Stores energy for winter; maintains dual attunement stability; high protein supports upcoming cold season.
+
+---
+
+### **Winter – Cold & Long Nights**
+
+* **Crops:** Stored Moonroot, Daybarley, Shadowleaf, Frostcap fungus, Sunleaf (stored)
+* **Proteins:** Nightfish (smoked/salted), Solarfish (smoked), Shadowbird eggs, Large Beast Meat
+* **Meals:**
+
+  * **Hearty Dual Stew:** Moonroot + Glowroot + Frostcap + Night/Day Fish + Preserved Meat
+  * **Energy Bars:** Dried grains + mixed berries + protein flakes
+  * **Warming Crystal-Infused Tea** – prevents energy shock
+
+**Effect:** Sustains energy, prevents attunement drift during long maintenance missions, supports crystal stabilization.
+
+---
+
+# ⚖️ **2. Diet Categories & Rules**
+
+| Category                   | Ingredients                                       | Purpose                                                         |
+| -------------------------- | ------------------------------------------------- | --------------------------------------------------------------- |
+| **Cooling / Hydrating**    | Sunmelon, Shadowmelon, Glowroot, Moonroot         | Prevent energy overload; maintain attunement stability          |
+| **High Protein**           | Nightfish, Solarfish, Duskworm larvae, Beast Meat | Maintain stamina and muscle function; allow long night/day work |
+| **High Carb / Energy**     | Daybarley, Nightcorn, Auric Rice                  | Sustains energy, prevents fatigue during crystal maintenance    |
+| **Attunement Balancing**   | Dual berries, Umbrafungus, Crystal-Infused Tea    | Regulate Solara and Noctis energy within body                   |
+| **Preservation / Storage** | Pickled leaves, salted meats, dried grains        | Seasonal energy storage and travel rations                      |
+
+---
+
+# 🍽 **3. Special Cross-Race Meals for Crystal Maintenance**
+
+When Umbrakine accompany Solari/Noctari for crystal maintenance:
+
+* **Neutralized Stew:**
+
+  * Moonroot + Glowroot + mixed fish + neutralized herbs
+  * Safe for both Solari and Noctari
+* **Dual Energy Bars:**
+
+  * Daybarley + Nightcorn + dried berries + protein flakes
+* **Crystal Tea:**
+
+  * Slight Solara + Noctis infusion to stabilize the eater’s attunement
+
+**Effect:** Prevents attunement rejection and allows visitors to perform their crystal-decharging tasks safely.
+
+---
+
+# 🌟 **4. Cultural Notes**
+
+* Umbrakine are **celebrated as culinary mediators** because their meals allow cooperation between Solari and Noctari.
+* **Festivals** often feature balanced dishes that represent dual attunement.
+* **Cooking skill** is highly respected; Umbrakine chefs are often employed as **stabilizers** in long-term crystal operations.
+
+---
