@@ -4,7 +4,7 @@
 
 
 
-### Legend
+### Map Legend
 
  - Brown - landmass
  - Square - Town
@@ -170,3 +170,100 @@ The heart of Terea is **interdependence**:
 If either crystal is left overstressed for too long, the imbalance gives birth to destructive monsters.
 
 Terea survives only through cooperation.
+
+# **Timeline of Terea**
+
+## **Era 0 — The Primordial Age**
+**Origin of the Crystals**
+- In the chaos before civilization, two great forces formed: **Solaris** (light) and **Nocturnis** (dark).  
+- Their collision created two mythic artifacts:  
+  - **Solara Crystal** — brilliant, warm, life-giving.  
+  - **Noctis Crystal** — cool, steady, shadow-bound.  
+- These crystals landed at opposite ends of Terea:  
+  - **Southeast** — Solara  
+  - **Northwest** — Noctis  
+- The land around each crystal slowly molded to its energy: fertile plains in the east, mineral-rich mountains in the west, and cold polar regions north and south shaped by the meeting of both energies.
+
+---
+
+## **Era 1 — The Dawn Era**
+**Early Crystal Usage**
+- Early tribes discovered the crystals' ambient energy.  
+- The **Solari** emerged near the Solara Crystal, developing agriculture and nature-aligned lifestyles.  
+- The **Noctari** formed near the Noctis Crystal, mastering mining, metallurgy, and craftwork.  
+- The **Umbrakine** arose in the polar regions where energies mixed weakly, adapting to frost and versatility.
+
+---
+
+## **Era 2 — The Age of Infinite Belief**
+**Crystal Worship & Overreliance**
+- Both Solari and Noctari civilizations grew immensely around their respective crystals.  
+- They believed the crystals to be **bottomless wells of power**.  
+- As usage increased, crystals began accumulating **stress**, but neither race understood this phenomenon.  
+- For centuries, the crystals appeared stable, fueling a rapid rise in prosperity, magic, and technology.
+
+---
+
+## **Era 3 — The First Great Shattering**
+**Unmaintained Crystal Implosion**
+- The Noctis Crystal reached maximum stress first.  
+- It **exploded**, causing the event now known as the **Great Shattering**.  
+- A massive portion of western lands collapsed into rifts; countless Noctari perished.  
+- The crystal reformed into a much **smaller, weaker shard**, barely supplying energy.  
+- “Monsters” — unstable elemental beings born from warped crystal stress — appeared for the first time across Terea.  
+- Panic spread across the world.
+
+---
+
+## **Era 4 — The Age of Realization**
+**Understanding Crystal Limits**
+- Scholars of all races studied the surviving Solara Crystal and the newly weakened Noctis shard.  
+- They discovered:  
+  - Crystals do **not** have infinite power.  
+  - Using them generates **stress**, which must be reduced.  
+  - Only **opposing energy** can release this stress — Solari must help decharge Noctis, and Noctari must help decharge Solara.  
+- The Umbrakine, exposed naturally to mixed energies, were the first to understand this balance.
+
+---
+
+## **Era 5 — The First Contact Wars**
+**Conflict Between Solari & Noctari**
+- After the Great Shattering, both races believed the other sabotaged or cursed their crystal.  
+- With tensions at their highest, the **first formal contacts between Solari and Noctari** occurred.  
+- What began as attempts at diplomacy quickly escalated into fear-driven conflict.  
+- The **First Great War** erupted — a prolonged series of battles fueled by misunderstanding and resource desperation.  
+- Neither side could claim victory; the Solara Crystal began showing signs of reaching its own stress limit.  
+- On the eve of a catastrophic second implosion, both races were forced to halt.
+
+---
+
+## **Era 6 — The Frostborn Witnesses**
+**Rise of the Umbrakine**
+- During the war, the Umbrakine emerged from the northern and southern frostlands.  
+- Their ability to endure both energies made them natural mediators.  
+- They revealed their knowledge of the crystals and taught both races the concept of **decharging**, warning of the consequences of misuse.  
+- With evidence of the Solara Crystal’s nearing failure, both sides listened.
+
+---
+
+## **Era 7 — The Pact of Terea**
+**A Culture of Mutual Stewardship**
+- The Solari, Noctari, and Umbrakine formed the **Crystal Accord**, a pact ensuring:  
+  - **Regular decharging rituals** performed cooperatively.  
+  - Cross-race assistance:  
+    - Solari counter overgrowth in Noctari territories.  
+    - Noctari counter decay in Solari lands.  
+  - Shared monitoring of monster activity as a measure of crystal stress.  
+- The world entered a new era enriched with cooperation, cultural exchange, and an understanding of shared survival.
+
+---
+
+## **Era 8 — The Current Age**
+**A Fragile, Balanced World**
+- Terea thrives in a delicate cycle of day and night energies.  
+- Crystals remain powerful but vulnerable.  
+- Monsters appear when balance tips, and all races are responsible for maintaining harmony.  
+- The legacy of the Great Shattering and First Contact War shapes politics, religion, and daily life.
+
+---
+
