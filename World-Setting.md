@@ -266,11 +266,6 @@ Terea survives only through cooperation.
 - The legacy of the Great Shattering and First Contact War shapes politics, religion, and daily life.
 
 ---
-Here is an updated system where **monsters are not unnatural entities**, but **enhanced, overcharged versions of regular animals, plants, fungi, or even elemental phenomena**, transformed by crystal stress.
-
-This version is more grounded, more ecological, and it ties even more naturally into the crystal mechanics.
-
----
 
 # **Monster Origin: Enhanced Wildlife of Terea**
 
@@ -414,4 +409,260 @@ It also reinforces that **every region’s wildlife can become monsters**, givin
 
 ---
 
+# 🌞 **Solari Diet**
 
+---
+
+## **1. Spring – Renewal and Light Awakening**
+
+Spring is **moderate warmth with increasing daylight**.
+Solari focus on **regeneration and fresh crops**.
+
+### **Staple Crops**
+
+* Brightberry sprouts
+* Sunleaf greens
+* Glowroot shoots
+* Auric radishes
+
+### **Proteins**
+
+* Young solarfish
+* Sunbird eggs
+
+### **Meals**
+
+* **Sunleaf Salad with Glowroot Dressing** – fresh, cooling, and hydrating.
+* **Brightberry Oat Porridge** – gentle energy boost.
+* **Auric Radish Pickles** – aid digestion and reset solar balance.
+
+### **Cultural Notes**
+
+* Eaten during **planting festivals** to encourage strong crop growth.
+* Light meals to sync with rising sun attunement.
+
+---
+
+## **2. Summer – Peak Sun and Energy**
+
+Summer is **hot and high Solara energy**.
+Solari need **cooling foods** and hydration while maintaining strength.
+
+### **Staple Crops**
+
+* Sunmelon
+* Daybarley
+* Radiant corn
+* Solarfruit (varieties harvested in peak sunlight)
+
+### **Proteins**
+
+* Solarfish (lightly cooked)
+* Sunbird eggs
+* Low-fat dayboar
+
+### **Meals**
+
+* **Sunmelon & Brightberry Salad** – refreshing, prevents overheating.
+* **Daybarley Flatbread with Radiant Corn Stew** – hearty but light.
+* **Cooling Dawnmint Infusion** – prevents Solara fever.
+
+### **Cultural Notes**
+
+* Summer feasts celebrate **harvest or solar festivals**.
+* Heavy physical activity is paired with cooling foods to prevent attunement overload.
+
+---
+
+## **3. Fall – Preparation and Storage**
+
+Fall is **mild, cooling, and harvest-focused**.
+Solari focus on **preserving energy for winter** and building reserves.
+
+### **Staple Crops**
+
+* Glowroot tubers
+* Sunleaf cabbage
+* Radiant squash
+* Auric nuts
+
+### **Proteins**
+
+* Dayboar (lean cuts)
+* Sunbird eggs
+* Solarfish preserved with herbs
+
+### **Meals**
+
+* **Glowroot & Radiant Squash Stew** – warming but moderate energy.
+* **Auric Nut Energy Bars** – portable for long work days.
+* **Pickled Sunleaf & Brightberry Combo** – stores freshness.
+
+### **Cultural Notes**
+
+* Eaten during **harvest ceremonies**.
+* Foods are dried, pickled, or fermented to store Solara energy for winter.
+
+---
+
+## **4. Winter – Cool and Light-Dependent**
+
+Winter is **cold, minimal daylight**.
+Solari focus on **warming, high-calorie foods** to maintain Solara attunement and body heat.
+
+### **Staple Crops**
+
+* Stored Daybarley
+* Glowroot preserved roots
+* Sunmelon stored in frostproof cellars
+* Sunleaf preserved in salts
+
+### **Proteins**
+
+* Solarfish (salted)
+* Sunbird eggs (dried or preserved)
+* Dayboar smoked or roasted
+
+### **Meals**
+
+* **Hearty Glowroot & Daybarley Stew** – prevents hypothermia and maintains solar energy.
+* **Baked Sunmelon Pies** – warming dessert with residual energy.
+* **Sunleaf Herb Tea** – prevents chill and fatigue.
+
+### **Cultural Notes**
+
+* Winter feasts are **smaller but calorie-dense**.
+* Focus on **slow, warming meals** to sustain energy for crystal maintenance trips.
+
+---
+
+# **Summary Table – Solari Seasonal Foods**
+
+| Season | Focus                  | Crops                                         | Proteins                         | Sample Meals                            | Cultural Notes                                   |
+| ------ | ---------------------- | --------------------------------------------- | -------------------------------- | --------------------------------------- | ------------------------------------------------ |
+| Spring | Renewal & fresh energy | Brightberry sprouts, Glowroot shoots, Sunleaf | Solarfish, Sunbird eggs          | Sunleaf Salad, Brightberry Oat Porridge | Planting festivals, light meals                  |
+| Summer | Cooling & hydration    | Sunmelon, Daybarley, Solarfruit               | Solarfish, Sunbird eggs, Dayboar | Sunmelon Salad, Daybarley Flatbread     | Solar festivals, high energy days                |
+| Fall   | Storage & preparation  | Glowroot tubers, Radiant squash, Auric nuts   | Dayboar, Solarfish               | Glowroot Stew, Auric Nut Bars           | Harvest ceremonies, preserved foods              |
+| Winter | Warming & sustaining   | Stored Daybarley, Glowroot roots, Sunleaf     | Solarfish, Sunbird eggs, Dayboar | Hearty Glowroot Stew, Sunmelon Pies     | Small, energy-dense meals, pre-travel sustenance |
+
+---
+
+# 🌑 **Noctari Diet**
+
+---
+
+## **1. Spring – Dark Renewal**
+
+Spring requires **attunement balancing**, but with higher meat intake to build strength after winter.
+
+### **Staple Crops**
+
+* Moonroot sprouts
+* Shadowleaf greens
+* Gloomberries
+* Nightshade tubers (low-toxin)
+
+### **Proteins (Increased)**
+
+* Nightfish (main)
+* Shadowbird eggs
+* Duskworm larvae
+* Young Nightbeast cuts (small nocturnal herbivores)
+
+### **Meals**
+
+* **Moonroot & Shadowleaf Stew with Nightbeast Chunks** – cooling yet protein-rich
+* **Gloomberry Porridge topped with Duskworm Crumble** – energy-dense
+* **Grilled Shadowbird Eggs & Moonroot Mash**
+
+---
+
+## **2. Summer – Sun Shield & Energy**
+
+Summer is **hot and challenging**; high meat intake provides stamina and cooling energy.
+
+### **Staple Crops**
+
+* Shadowmelon
+* Nightcorn
+* Umbrafungus
+* Gloomleaf
+
+### **Proteins**
+
+* Deepwater Nightfish
+* Shadowbird eggs
+* Duskworm larvae
+* Solar-Hunted Nocturnal Deer or Small Day-Boar (lightly cooked)
+
+### **Meals**
+
+* **Shadowmelon Salad with Grilled Nightfish**
+* **Umbrafungus Stew with Deer Chunks** – prevents energy drain from Solara exposure
+* **Duskworm & Moonroot Wraps** – portable for travel
+
+---
+
+## **3. Fall – Harvest & Protein Storage**
+
+Fall prepares Noctari for winter with **high-protein preserved foods**.
+
+### **Staple Crops**
+
+* Nightcorn
+* Shadowleaf cabbage
+* Moonroot tubers
+* Gloomberries
+
+### **Proteins (Increased)**
+
+* Duskworm larvae
+* Shadowbird eggs
+* Nightfish (salted/smoked)
+* Noctis-Harvested Beast Meat (stored for winter)
+
+### **Meals**
+
+* **Moonroot & Shadowleaf Stew with Preserved Nightbeast Meat**
+* **Gloomberry Meat Pies**
+* **Nightcorn Porridge topped with Duskworm Protein Flakes**
+
+---
+
+## **4. Winter – Cold & Long Nights**
+
+Winter requires **high-calorie, protein-heavy meals** for warmth, energy, and long crystal maintenance shifts.
+
+### **Staple Crops**
+
+* Stored Moonroot
+* Nightcorn (dried)
+* Shadowleaf (salted/pickled)
+* Frostcap fungus
+
+### **Proteins (Increased)**
+
+* Nightfish (salted/smoked)
+* Duskworm larvae
+* Shadowbird eggs
+* Large Noctis-Harvested Beasts (roasted or stewed)
+* Cave-Caught Predatory Rodents (supplementary)
+
+### **Meals**
+
+* **Moonroot & Frostcap Stew with Roasted Nightbeast Chunks** – warming and protein-rich
+* **Nightcorn Porridge with Shadowbird Egg Crumble** – high energy
+* **Gloomberry Meat Loaf** – preserved protein for long nights
+
+---
+
+# **Summary Table – High-Protein Noctari Seasonal Diet**
+
+| Season | Focus                   | Crops                                         | Proteins                                                | Sample Meals                                                    | Notes                                           |
+| ------ | ----------------------- | --------------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------- |
+| Spring | Renewal & strength      | Moonroot sprouts, Shadowleaf, Gloomberries    | Nightfish, Shadowbird eggs, Duskworm, Young Nightbeast  | Moonroot & Nightbeast Stew, Gloomberry Porridge                 | Protein supports muscle recovery after winter   |
+| Summer | Sun shielding & stamina | Shadowmelon, Nightcorn, Umbrafungus           | Nightfish, Shadowbird eggs, Duskworm, Nocturnal Deer    | Shadowmelon Salad w/ Nightfish, Umbrafungus Stew w/ Deer Chunks | Stamina for long-day travel & heat resistance   |
+| Fall   | Harvest & storage       | Nightcorn, Moonroot, Shadowleaf, Gloomberries | Duskworm, Shadowbird eggs, Nightfish, Stored Beast Meat | Moonroot Stew w/ Preserved Meat, Gloomberry Meat Pies           | Prepares body for winter, preserves protein     |
+| Winter | Cold & endurance        | Moonroot, Nightcorn, Shadowleaf, Frostcap     | Nightfish, Duskworm, Shadowbird eggs, Large Beast Meat  | Moonroot & Frostcap Stew w/ Nightbeast, Gloomberry Meat Loaf    | High-calorie protein sustains long night shifts |
+
+---
