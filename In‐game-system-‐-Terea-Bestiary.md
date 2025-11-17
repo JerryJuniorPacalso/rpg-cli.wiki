@@ -102,3 +102,168 @@ Born near regions where Solara and Noctis stresses collide. Its claws alternate 
 
 ## **30. Astralyte Wisp**
 A rare floating entity created when crystal stress overwhelms ambient natural life. It whispers in forgotten languages and flickers between light and shadow.
+
+# **Terea Bestiary — Crafting Drops & Materials Index**
+
+---
+
+## **1. Dawnback Hare**
+- **Common:** Dawnfur Pelt  
+- **Rare:** Radiant Lens (from eyes)  
+- **Use:** Lightweight armor, visibility cloaks, flash-bombs.
+
+## **2. Embercrest Rooster**
+- **Common:** Ember Feathers  
+- **Rare:** Ignition Gland  
+- **Use:** Fire-start charms, heated cooking stones, flame traps.
+
+## **3. Bristlevine Boar**
+- **Common:** Vine-Spined Hide  
+- **Rare:** Burrowheart Root  
+- **Use:** Durable leather, entangling traps, regenerative salves.
+
+## **4. Plainsglare Stag**
+- **Common:** Gleam Antler Shards  
+- **Rare:** Solar Prism Antler  
+- **Use:** Light-based weapons, beacon towers, precision focusing tools.
+
+## **5. Sunscale Monitor**
+- **Common:** Heatscale Plates  
+- **Rare:** Thermic Core  
+- **Use:** Heat-resistant gear, furnace upgrades, mining torches.
+
+## **6. Giltpaw Cougar**
+- **Common:** Mirage Fur  
+- **Rare:** Refraction Tendon  
+- **Use:** Camouflage cloaks, illusion charms, evasive gear.
+
+## **7. Cindermolt Hawk**
+- **Common:** Sootfeathers  
+- **Rare:** Emberflight Pinion  
+- **Use:** Smoke bombs, scouting drones, incendiary arrows.
+
+## **8. Bloomrot Treant**
+- **Common:** Corrosive Petals  
+- **Rare:** Rotblossom Core  
+- **Use:** Acid vials, fertilizer boosters, plant-control charms.
+
+---
+
+## **9. Duskshroud Wolf**
+- **Common:** Shadowfur Tufts  
+- **Rare:** Gloom Fang  
+- **Use:** Stealth armor, fear-inducing relics, dark-resonance trinkets.
+
+## **10. Umbermaw Mole**
+- **Common:** Obsidic Claws  
+- **Rare:** Echo Organ  
+- **Use:** Mining picks, vibration sensors, seismic grenades.
+
+## **11. Shadeback Owl**
+- **Common:** Moon-silk Feathers  
+- **Rare:** Paralyzing Ocular Membrane  
+- **Use:** Silent cloaks, paralysis darts, Noctis-attuned talismans.
+
+## **12. Nightspine Serpent**
+- **Common:** Hypnotic Scales  
+- **Rare:** Luminic Venom Sac  
+- **Use:** Mesmer charms, toxin vials, serpent-line whips.
+
+## **13. Frostgnarl Bear**
+- **Common:** Coldfur Hide  
+- **Rare:** Frostheart Chunk  
+- **Use:** Cold-resistant coats, cryo-traps, frost-forging alloys.
+
+## **14. Deepgroan Tortoise**
+- **Common:** Resonant Shell Fragments  
+- **Rare:** Echo Chamber Heart  
+- **Use:** Sound weapons, shockwave shields, acoustic sensors.
+
+## **15. Grimlatch Bat**
+- **Common:** Echo Wing Leather  
+- **Rare:** Voice-Mimic Gland  
+- **Use:** Sound-masking gear, echo-locators, voice-changing tools.
+
+---
+
+## **16. Umberslough Leech**
+- **Common:** Toxic Slime  
+- **Rare:** Crystallized Blood Pearl  
+- **Use:** Poisons, crystal-detox kits, purifying filters.
+
+## **17. Murkmire Croaker**
+- **Common:** Resonant Vocal Cord  
+- **Rare:** Bone-Rattle Stone  
+- **Use:** Noise grenades, swamp-signal devices, anti-beast whistles.
+
+## **18. Mireglass Toad**
+- **Common:** Reflective Gel  
+- **Rare:** Transparency Gland  
+- **Use:** Mirror traps, stealth coatings, hazmat suits.
+
+## **19. Sporeburst Capra**
+- **Common:** Lumispore Wool  
+- **Rare:** Sporeburst Sac  
+- **Use:** Bio-lamps, fungal medicine, spore traps.
+
+## **20. Bogtide Serpent**
+- **Common:** Mire-Fluid Scales  
+- **Rare:** Liquefaction Core  
+- **Use:** Chemical solvents, hydraulic tools, shape-shifting materials.
+
+---
+
+## **21. Glacierthorn Elk**
+- **Common:** Icicle Horn Fragments  
+- **Rare:** Frostspike Antler  
+- **Use:** Ice projectiles, cryo-infusions, frost-runes.
+
+## **22. Shiverhide Lynx**
+- **Common:** Frostpattern Fur  
+- **Rare:** Coldshift Tail Charm  
+- **Use:** Storm cloaks, chill traps, thermal-modifying boots.
+
+## **23. Frostwake Wyrmling**
+- **Common:** Frostscale Chips  
+- **Rare:** Wyrmling Mist Core  
+- **Use:** Freezing potions, ice-breath weapons, cooling engines.
+
+## **24. Snowveil Fox**
+- **Common:** Snowcloak Fur  
+- **Rare:** Veil Crystal  
+- **Use:** Snow-camouflage armor, stealth runes, temperature-control devices.
+
+---
+
+## **25. Ironcarapace Beetle**
+- **Common:** Metal Shell Plates  
+- **Rare:** Reactive Carapace Node  
+- **Use:** Armor plating, explosive bolts, magnetic tools.
+
+## **26. Forgeback Toad**
+- **Common:** Heatplate Scales  
+- **Rare:** Smelting Gland  
+- **Use:** Portable furnaces, ore refiners, flameproof armor.
+
+## **27. Quillforge Porcupine**
+- **Common:** Metal Quills  
+- **Rare:** Forged Spine Core  
+- **Use:** Piercing arrows, quill mines, metallurgical catalysts.
+
+## **28. Riftcarve Worm**
+- **Common:** Mineral-Eating Acid  
+- **Rare:** Riftcore Organ  
+- **Use:** Mining explosives, earth-movers, terrain-shapers.
+
+---
+
+## **29. Twinflare Mantis**
+- **Common:** Dual-element Claw Shards  
+- **Rare:** Fluxheart Crystal  
+- **Use:** Hybrid elemental weapons, temperature-switch blades, dual-energy conduits.
+
+## **30. Astralyte Wisp**
+- **Common:** Etherglass Droplets  
+- **Rare:** Astralyte Core  
+- **Use:** High-tier enchantments, crystal stabilization tools, teleportation tech.
+
