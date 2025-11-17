@@ -784,3 +784,85 @@ When Umbrakine accompany Solari/Noctari for crystal maintenance:
 * **Cooking skill** is highly respected; Umbrakine chefs are often employed as **stabilizers** in long-term crystal operations.
 
 ---
+
+# 🌞 **Solari – Sun-Aligned Society**
+
+## **Core Traits**
+
+* Active during the **day**
+* Sun-attuned biology; natural affinity for light, warmth, and growth
+* Agriculture-focused, socially organized, and cooperative
+
+## **Typical Roles & Jobs**
+
+| Role                                                 | Description                                                             | Notes                                                   |
+| ---------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------- |
+| **Farmer / Agriculturalist**                         | Cultivates sun crops, manages irrigation, and harvests solar-rich crops | Most common role; ensures food supply                   |
+| **Crystal Maintainer (Noctis Discharge Specialist)** | Travels to west/Noctari regions to discharge Noctis crystal             | Requires travel rations and Umbrakine supervision       |
+| **Healer / Herbalist**                               | Uses solar-aligned herbs and plants for medicine                        | Combines botanical knowledge with Solara attunement     |
+| **Builder / Architect**                              | Constructs sun-grid terraces, mirrors, and solar-enhanced homes         | Integrates Solara crystals into infrastructure          |
+| **Trader / Merchant**                                | Exchanges surplus crops, solar tools, and goods with other regions      | Often works with Umbrakine intermediaries               |
+| **Scout / Ranger**                                   | Monitors lands during daylight, guards Solara crystal                   | Uses enhanced vision and attunement-based tools         |
+| **Scholar / Researcher**                             | Studies Solara energy, plants, and attunement patterns                  | Research supports agriculture, health, and crystal work |
+| **Artisan / Crafter**                                | Produces light-based crafts, sun-infused textiles, and ceremonial items | Cultural expression, often for festivals                |
+
+---
+
+# 🌑 **Noctari – Night-Aligned Society**
+
+## **Core Traits**
+
+* Active during the **night**
+* Dark/Noctis-attuned biology; excels in mining, stealth, shadow resonance
+* High protein diet supports stamina for long night work
+
+## **Typical Roles & Jobs**
+
+| Role                                                 | Description                                                         | Notes                                                    |
+| ---------------------------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------------- |
+| **Miner / Metalworker**                              | Extracts ores, metals, and Noctis-energy minerals                   | Often works near Noctis crystal; high endurance needed   |
+| **Crystal Maintainer (Solara Discharge Specialist)** | Travels east/Solari regions to discharge Solara crystal             | Requires careful rations and protection against daylight |
+| **Hunter / Forager**                                 | Hunts nocturnal beasts, gathers shadow plants                       | Provides meat and medicinal ingredients                  |
+| **Smith / Artisan**                                  | Crafts weapons, armor, and tools from mined metals                  | Often infused with Noctis energy                         |
+| **Scout / Night Watcher**                            | Patrols lands, monitors monster activity                            | Enhanced night vision and stealth skills                 |
+| **Alchemist / Potion Maker**                         | Uses shadow plants and monster parts to craft medicines and potions | Often collaborates with Umbrakine for attunement balance |
+| **Scholar / Historian**                              | Studies nocturnal ecology, monster evolution, and energy flows      | Supports both defense and resource management            |
+| **Cook / Preserver**                                 | Prepares protein-heavy rations for long nights                      | Ensures food sustains high-energy nocturnal work         |
+
+---
+
+# 🌗 **Umbrakine – Dual-Attuned Society**
+
+## **Core Traits**
+
+* Active both **day and night**, flexible schedule
+* Naturally attuned to both Solara and Noctis, but less extreme
+* Rare, often shunned historically, but critical as **mediators and stabilizers**
+
+## **Typical Roles & Jobs**
+
+| Role                                 | Description                                                                 | Notes                                                        |
+| ------------------------------------ | --------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| **Crystal Stabilizer / Veil Weaver** | Monitors and stabilizes Solara and Noctis crystals                          | Cannot discharge crystals but prevents stress spikes         |
+| **Cook / Mediator**                  | Prepares cross-race meals for Solari/Noctari during crystal maintenance     | Balances energy to prevent attunement rejection              |
+| **Alchemist / Researcher**           | Experiments with dual attunement, monster ingredients, and hybrid medicines | Supports both races with neutralized potions and buffs       |
+| **Scholar / Historian**              | Maintains knowledge of both Solari and Noctari cultures                     | Acts as bridge for cross-race diplomacy                      |
+| **Scout / Envoy**                    | Travels between regions safely due to natural attunement balance            | Often guides crystal maintenance missions                    |
+| **Healer / Energy Therapist**        | Treats attunement misalignment or overcharge in both Solari and Noctari     | Often employs dual-energy herbs and crystal-infused remedies |
+| **Craftsman / Toolmaker**            | Produces tools usable in both light and dark regions                        | Especially important for crystal work and mining             |
+| **Diplomat / Mediator**              | Negotiates disputes and enforces the Solari-Noctari pact                    | Their dual attunement makes them culturally neutral          |
+
+---
+
+# **Role Summary by Function**
+
+| Function                          | Solari                     | Noctari                       | Umbrakine                               |
+| --------------------------------- | -------------------------- | ----------------------------- | --------------------------------------- |
+| **Crystal Management**            | Discharge opposite crystal | Discharge opposite crystal    | Stabilization & monitoring              |
+| **Agriculture / Food Production** | Crops, harvest, cooking    | Protein hunting, preservation | Neutralized meals, cross-race nutrition |
+| **Combat / Defense**              | Scouts, rangers            | Miners, patrollers, hunters   | Envoys, mediators, guides               |
+| **Crafting / Production**         | Light crafts, buildings    | Weapons, armor, tools         | Cross-region tools, dual-purpose items  |
+| **Research / Scholarship**        | Botany, Solara study       | Monsters, Noctis ecology      | Cross-attunement research, history      |
+| **Medicine / Healing**            | Herbalists                 | Alchemists, preservers        | Energy therapists, dual remedies        |
+
+---
