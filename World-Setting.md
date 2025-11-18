@@ -1,3 +1,5 @@
+# Map
+
 [**Draft World Map**](https://github.com/user-attachments/assets/b3af0b20-c7a1-4d0c-819c-2fe5a63d7974)
 
 <img width="978" height="886" alt="Draft World Map" src="https://github.com/user-attachments/assets/b3af0b20-c7a1-4d0c-819c-2fe5a63d7974" />
@@ -19,18 +21,33 @@ Map Legend
 
 
 
-# 🌍 **Terea — World Summary**
+# Terea — World Summary
 
-Terea is a world shaped by the eternal dance between **daylight** and **darkness**, sustained by two ancient and colossal structures known as the **Solara Crystal** and the **Noctis Crystal**. Positioned diagonally across the world—**Solara in the southeast** and **Noctis in the northwest**—their radiant forces give birth to the biomes, cultures, and civilizations of the land.
-
-But harmony in Terea does not happen naturally.  
-It must be actively maintained.
+Terea is a world shaped by the eternal dance between **daylight** and **darkness**, sustained by two ancient and colossal structures known as the **Solara Crystal** and the **Noctis Crystal**. Positioned diagonally across the world—**Solara in the northwest** and **Noctis in the southeast**—their radiant forces give birth to the biomes, cultures, and civilizations of the land.
 
 ---
 
-# 🟡 **The Two Crystals**
+# The Two Crystals
 
-## 🌞 **Solara Crystal (Southeast)**
+## Solara Crystal (northwest)
+**Form Factor: Rooted Crystal Lattice**
+ - The crystal grows as interconnected roots sprawling across the surface, forming a lattice or web-like structure.
+ - Energy flows through the root network like veins, accumulating stress as it radiates outward.
+
+**Geography**
+ - Core Node / Central Root Base
+   - The main root serves as the **central energy hub**.
+   - Most of the crystal’s stored energy is concentrated here.
+   - Overstressing this core threatens the **entire root network**.
+ - Sprawling Root Network
+   - Roots extend horizontally in all directions, forming **rooms, pathways, or open plazas** of crystal.
+   - Nodes appear at intersections or thick segments of the roots.
+   - Stress propagates along the network: a stressed node can **overload nearby roots**, causing fractures or instability.
+ - Peripheral Root Tips
+   - These are the ends of the network, closest to settlements or open areas.
+   - High-energy points for harvesting light or performing rituals.
+   - Fragile and vulnerable to environmental damage.
+
 Radiates:
 - Warmth  
 - Light  
@@ -45,7 +62,33 @@ Empowers:
 
 ---
 
-## 🌑 **Noctis Crystal (Northwest)**
+## Noctis Crystal (southeast)
+**Form Factor: Clustered Crystals / Crystal Network**
+ - A network of smaller crystals connected by energy veins or ley lines to a singular core crystal.
+ - Core Node (Deep Underground): The main crystal acts as the energy heart of the network.
+   - All stress ultimately propagates toward this core.
+ - Satellite Nodes:
+   - Smaller crystals connected to the core via subterranean veins.
+   - Each node emits energy locally and accumulates partial stress.
+   - Can be individually maintained, but neglect or damage propagates stress to the core.
+
+**Geography**
+ - Core Node:
+   - Located deep underground, acting as the “heart” of the network.
+   - Heavily protected by natural crystal formations, tunnels, and monsters.
+   - Central hub for stress accumulation — the ultimate “final room” of the dungeon.
+ - Satellite Nodes:
+   - Smaller crystal clusters branching from the core via energy veins (tunnels or corridors).
+   - Each node has its own microenvironment:
+     - Caverns, crystal halls, subterranean rivers of energy, shadow-lit tunnels.
+   - Nodes can be partially collapsed, unstable, or require maintenance, creating dynamic hazards.
+ - Energy Veins / Conduits:
+   - Act as corridors linking nodes to the core.
+   - Some may be passable only by skilled caretakers or require navigating energy flows.
+   - Damage to veins (e.g., from stress spikes or intrusions) can propagate stress to the core, creating dungeon-wide hazards.
+ - Crystals emit light/shadow depending on stress → environmental puzzles, traps, and atmospheric tension.
+ - Partial implosions cause localized cave-ins, magical anomalies, or shifting tunnels.
+
 Radiates:
 - Coolness  
 - Darkness  
@@ -60,19 +103,188 @@ Empowers:
 
 ---
 
-## ⚙️ **Crystal Mechanics — “Stress Accumulation”**
-Crystals do not *run out* of power.  
-Instead, they accumulate **Stress** the more they are used.
+## Crystal Stress
 
-- Overused **Solara** → *Light Stress*  
-- Overused **Noctis** → *Dark Stress*
+All crystals in the world (Solari & Noctis) share a **unified energy–stress model**:
 
-Only the *opposite race* can relieve a crystal’s stress:
+1. **Crystals continuously generate energy** (light or shadow).
+1. As energy output increases with age, **stress naturally accumulates inside the crystal structure**.
+1. **Using the crystal’s energy** (magic, tech, blessings) **adds additional stress**.
+1. If stress exceeds safe thresholds, **structural instability spreads**, leading to partial collapses or full implosion.
 
-- **Noctari** relieve **Solara** stress.  
-- **Solari** relieve **Noctis** stress.
+Crystals must be **regularly maintained** to prevent catastrophic failure.
 
-If a crystal remains stressed too long, monsters begin to appear.
+### Unified Stress System Summary
+
+Crystals generate and circulate powerful energy; natural buildup, user extraction, and environmental factors create stress within their lattice/networks, which must be regularly reduced through race-specific rituals and life-force sacrifices to prevent catastrophic implosion.
+
+### Sources of Crystal Stress
+
+#### Natural Energy Accumulation (Automatic Stress)
+
+* Crystals grow stronger as they age.
+* More energy = more internal pressure.
+* This slow buildup is inevitable.
+
+#### Energy Usage by People (Triggered Stress)
+
+When individuals draw energy from the crystal:
+
+* They temporarily **disrupt energy flow** within the lattice/network.
+* This creates **local pressure spikes** that propagate back to the core or main conduits.
+
+**Why usage adds stress:**
+Energy isn’t stored like a battery.
+It circulates like a **pressurized fluid** within the lattice.
+
+**Drawing energy creates:**
+* Backflow turbulence
+* Uneven distribution
+* Sudden vacuum pockets
+  These trigger stress fractures rather than relieve them.
+
+#### Environmental Conditions
+
+* Earthquakes, storms, mana storms, natural phenomenas
+
+#### Structural Damage
+
+* Cracked roots (Solari)
+* Fractured conduits (Noctis)
+* External forces (war, mining attempts)
+
+### How Stress Spreads Through Each Crystal Type
+
+#### Solari Crystal – Root Lattice (Surface)
+
+* Stress spreads horizontally across ground-level root networks.
+* Root intersections act as **stress transfer nodes**.
+* Overstressed root tips can shatter and propagate cracks inward toward the Core Root Base.
+
+#### Noctis Crystal – Underground Network
+
+* Stress spreads vertically and horizontally.
+* Fractured conduits cause pressure waves that head toward the Core Crystal.
+* Deep Core stress is extremely dangerous — it can destabilize the entire network.
+
+### Methods to Reduce Stress (Per Race)
+
+#### Solari Maintenance
+
+1. **Energy Harmonization** – smoothing chaotic light flows across roots
+1. **Life-Force Sacrifice** – absorbing/grounding excess energy
+1. **Root Repair** – binding fractures with light techniques
+
+#### Noctari Maintenance
+
+1. **Energy Redirection** – channeling excess energy into caverns
+1. **Energy Absorption (Sacrifice)** – absorbing shadow density into their bodies
+1. **Core Stabilization Rituals** – group balancing of core pressure
+
+#### Umbrakine Support Role
+
+(They cannot fully maintain crystals but can assist.)
+
+For **Solari**:
+* Dual-Flow Harmonization
+* Light energy bleed-off
+
+For **Noctis**:
+* Shadow-Light Balance Rituals
+* Micro-surge Dampening
+
+**Drawback:**
+Umbrakine lifespan decreases with repeated use.
+
+### Thresholds & Implosion Logic
+
+An implosion occurs when **total stress exceeds structural tolerance**.
+
+#### What Happens During Implosion
+
+* Energy lattice collapses on itself
+* A rapid inward collapse followed by a shockwave
+* Light or shadow storms depending on crystal type
+* Environmental devastation
+
+#### Partial Failures
+
+Before full implosion, crystals go through:
+
+1. **Localized fractures**
+1. **Conduit collapses**
+1. **Stress surges**
+1. **Stability drops**
+1. **Critical State** (tipping point)
+
+Maintenance becomes harder the longer collapse is delayed.
+
+### Mining Crystals
+
+* Removing any part of a Solari or Noctis crystal **destroys energy flow cohesion**.
+* Even tiny mining attempts cause:
+  * Pressure imbalance
+  * Stress shockwaves
+  * Near-instant collapse of nearby nodes
+
+Historically, mining attempts have resulted in lethal explosions or network-wide fractures.
+Crystals require their full structure to remain intact.
+
+### Umbrakine Unique Position in the Stress System
+
+* They rely on both crystals for survival.
+* Their mixed energy prevents forming their own crystal.
+* They are essential mediators but suffer higher costs when helping.
+* Their existence creates political and narrative tension:
+
+  * Neither race fully claims them
+  * Both rely on their hybrid abilities
+
+---
+
+### Solari Crystal Maintenance
+
+**Form Factor:** *Surface-level Crystal Root Lattice* (roots sprawling across the ground)
+
+#### How Stress Works
+* Energy flows from the **Core Root Base** → outward through root intersections → peripheral root tips.
+* As energy output increases naturally over time, **stress accumulates**, especially at intersections and tips.
+* Using crystal energy (light, magic, tech) increases stress further.
+
+#### How Solari Maintain Their Crystal
+1. **Energy Harmonization Rituals**
+   * Solari caretakers walk the root lattice, channeling their own **light-aligned energy** to smooth chaotic flows.
+   * This reduces local stress on overburdened nodes.
+1. **Life-Force Sacrifice**
+   * When stress becomes too high, a caretaker may **offer their own life force**.
+   * Their life essence temporarily stabilizes or resets a root node, at the cost of:
+     * Reduced lifespan
+     * Physical exhaustion or permanent weakening
+
+### Noctis Crystal Maintenance
+**Form Factor:** *Clustered Underground Crystal Network with a Deep Core*
+(Creates a multi-level subterranean “dungeon”)
+
+#### **How Stress Works**
+* Energy flows from the **Core Crystal** through tunnels to smaller cluster nodes.
+* Over time, energy density rises → stress accumulates in nodes and conduits.
+* Using the energy (shadow magic, abilities) adds spike stress across the network.
+
+#### How Noctari Maintain Their Crystal
+1. **Energy Venting & Redistribution**
+   * Noctari enter the underground network and **redirect excess energy** from unstable nodes to the surrounding cavern walls.
+   * They stabilize “hot spots” where stress is concentrated.
+1. **Life-Force Absorption Rituals**
+   * A caretaker can absorb some of the crystal’s excess energy into themselves.
+   * This reduces node stress but:
+     * Permanently shortens the caretaker’s lifespan
+     * Risks corruption or “energy sickness”
+1. **Tunnel & Vein Repair**
+   * Fractured conduits cause stress surges toward the core.
+   * Noctari reinforce these veins using **shadow-binding rituals**.
+1. **Core Chamber Stabilization**
+   * Deep maintenance required periodically.
+   * A ritual circle allows multiple Noctari to collectively lower core stress (group sacrifice/effort).
 
 ---
 
