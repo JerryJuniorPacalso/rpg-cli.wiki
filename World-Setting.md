@@ -871,3 +871,122 @@ When Umbrakine accompany Solari/Noctari for crystal maintenance:
 | **Medicine / Healing**            | Herbalists                 | Alchemists, preservers        | Energy therapists, dual remedies        |
 
 ---
+
+# 🜂 **Solari — Lifespan, Death, and Cultural Views**
+
+**Lifespan:** *60–80 years (shortest)*
+**Crystal maintenance effect:** *Instant death due to complete life-energy burnout*
+
+### 🌞 **Cultural View of Death**
+
+Solari see death as **burning one’s last light**, a natural and honorable end.
+Their short lifespan shapes a culture that values:
+
+* **Intensity over longevity**
+* **Achievement, legacy, and visible contributions to the community**
+* **Celebration of the individual’s “final blaze”**
+
+A common Solari belief:
+**“It is not how long you shine, but how brightly.”**
+
+### 🌞 **On Crystal Sacrifice**
+
+Because a Solari who performs maintenance **dies immediately**:
+
+* It is considered the **highest possible honor**, called *The Final Radiance*.
+* Only volunteers are chosen, often elders, but sometimes younger heroes.
+* Their names are engraved onto the **Pillars of Dawnspark**, ensuring immortality through memory.
+
+### 🌞 **View on Aging**
+
+Aging is seen as **the dimming glow**, but not tragic:
+
+* Elder Solari mentor youth
+* Wrinkles are called *sunlines*, symbols of wisdom
+* Frailty is accepted as a sign of a life well spent
+
+---
+
+# 🜁 **Noctari — Lifespan, Death, and Cultural Views**
+
+**Lifespan:** *140–180 years (longest)*
+**Crystal maintenance effect:** *Lifespan reduced by 20–40% but rarely fatal*
+
+### 🌙 **Cultural View of Death**
+
+Noctari see death as **the Returning Fade**—a calm dissolution back into the Shadowflow.
+
+Their culture values:
+
+* **Longevity, patience, and foresight**
+* Keeping the past alive through oral tradition
+* Quiet, reflective mourning rather than celebration
+
+A common Noctari expression:
+**“To fade is to return.”**
+
+### 🌙 **On Crystal Sacrifice**
+
+Because Noctari only lose lifespan—not immediate life:
+
+* Maintenance is **rotational and communal**, part of “Shadow Duties”
+* Volunteers are honored but not martyred
+* A Noctari who performs many cycles of maintenance gains the title:
+  **“Eclipsed Elder,”** one who has given much of their years to protect the tribe.
+
+### 🌙 **View on Aging**
+
+Aging is **a graceful dimming**, respected deeply:
+
+* Elders are archivists of culture
+* Age spots are called *moonflecks*, believed to show connection to the crystal
+* A very old Noctari is considered **closest to the Shadowflow**, hence spiritually revered
+
+---
+
+# 🜄 **Umbrakine — Lifespan, Death, and Cultural Views**
+
+**Lifespan:** *90–120 years (moderate)*
+**Crystal maintenance effect:**
+
+* **Nearly impossible**—the crystal repels mixed Solari/Noctari attunement
+* Attempting maintenance causes violent feedback, so they simply **cannot** perform it
+
+### 🜄 **Cultural View of Death**
+
+Umbrakine see death as **dissolution of balance**, a natural cycle:
+
+* They practice neutral funerary rites
+* Focus on returning the body to the land, desert sands, or obsidian caves
+* Death is accepted, but not glorified or feared
+
+Their common saying:
+**“All shadows come from light. All light is born of shadow.”**
+
+### 🜄 **On Crystal Sacrifice**
+
+Since they cannot do the ritual:
+
+* Umbrakine traditionally serve as **guides, mediators, and preventers**
+* They help schedule maintenance rotations for both races
+* They also create tools, conduits, and stabilizers to reduce the frequency of sacrifices
+
+### 🜄 **View on Aging**
+
+Aging is seen as **shifting from imbalance to equilibrium**:
+
+* Gray hair is considered the “sand’s blessing”
+* Elders become impartial judges
+* There is no shame or pride—aging is simply *natural balance manifest*
+
+---
+
+# 🔶 **Summary Table**
+
+| Race          | Lifespan    | Effect of Crystal Maintenance   | Cultural View on Death                       | Attitude Toward Aging            |
+| ------------- | ----------- | ------------------------------- | -------------------------------------------- | -------------------------------- |
+| **Solari**    | 60–80 yrs   | Instant death                   | A final blaze; heroic                        | Celebrated as sunlines of wisdom |
+| **Noctari**   | 140–180 yrs | Lifespan drastically shortened  | A peaceful fade; returning to the Shadowflow | Highly revered; spiritual        |
+| **Umbrakine** | 90–120 yrs  | Impossible; crystals repel them | Balance returning to the land                | Neutral, natural equilibrium     |
+
+---
