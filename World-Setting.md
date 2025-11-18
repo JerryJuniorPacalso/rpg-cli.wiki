@@ -48,18 +48,6 @@ Terea is a world shaped by the eternal dance between **daylight** and **darkness
    - High-energy points for harvesting light or performing rituals.
    - Fragile and vulnerable to environmental damage.
 
-Radiates:
-- Warmth  
-- Light  
-- Growth  
-- Vitality  
-
-Empowers:
-- Agriculture  
-- Healing  
-- Plant life  
-- Solar-based technology  
-
 ---
 
 ## Noctis Crystal (southeast)
@@ -89,18 +77,6 @@ Empowers:
  - Crystals emit light/shadow depending on stress → environmental puzzles, traps, and atmospheric tension.
  - Partial implosions cause localized cave-ins, magical anomalies, or shifting tunnels.
 
-Radiates:
-- Coolness  
-- Darkness  
-- Mineral resonance  
-- Stability  
-
-Empowers:
-- Mining  
-- Metalwork  
-- Forgecraft  
-- Subterranean machinery  
-
 ---
 
 ## Crystal Stress
@@ -114,9 +90,128 @@ All crystals in the world (Solari & Noctis) share a **unified energy–stress mo
 
 Crystals must be **regularly maintained** to prevent catastrophic failure.
 
-### Unified Stress System Summary
+### Unified Stress System
 
 Crystals generate and circulate powerful energy; natural buildup, user extraction, and environmental factors create stress within their lattice/networks, which must be regularly reduced through race-specific rituals and life-force sacrifices to prevent catastrophic implosion.
+
+#### Origin Principle: The Crystals Are “Energy-Converting Ecosystems”
+
+Both Solari and Noctis crystals are **living arcane ecosystems**, not inert rocks.
+
+Each crystal absorbs raw ambient cosmic energy:
+* The sunward Solari Crystal absorbs **solar radiance**.
+* The night-aspected Noctis Crystal absorbs **astral shadowflow**.
+
+This converted energy is stored inside a **metaphysical reservoir**.
+As this reservoir fills, **internal pressure = Stress**.
+
+#### Why Stress Builds Naturally
+
+Crystals convert energy **continuously**, but their structure is finite.
+When intake > release capacity → pressure accumulates → crystal stress.
+
+Thus, even if nobody uses the energy, the crystal slowly approaches an implosion event.
+
+#### Why *Using* Crystal Energy Increases Stress
+
+Using energy from the crystal does **not** remove raw internal pressure directly.
+Instead, usage forces the crystal to **accelerate its conversion cycle** to replenish the lost energy.
+
+**The core idea:** Energy extraction triggers a compensatory surge in conversion rate → faster intake → higher structural strain.
+
+In biological terms:
+* If the crystal is like a heart, draining energy is like making it beat faster.
+* The “overclocking” accelerates stress far more than the tiny reduction from the drained energy.
+
+**Result:**
+Using crystal energy **increases stress**, not decreases it.
+
+#### Why Sacrificing Life Force Reduces Stress (The Great Equalizer)
+
+Life-force does not refill energy.
+Instead, it temporarily **strengthens the crystal’s structure**, increasing its stress-handling capacity.
+
+Life force contains:
+* **Order (Solari)** → stabilizes crystalline geometry
+* **Entropy (Noctari)** → dissipates chaotic pressure
+* **Balance (Umbrakine)** → harmonizes both forces
+
+When a being performs a *life-force stabilizing rite*:
+
+**The crystal’s lattice becomes momentarily flexible instead of brittle.**
+
+This allows it to “vent” accumulated metaphysical pressure safely.
+
+However:
+ - Sacrifice shortens lifespan because…
+
+Life force = the metaphysical equivalent of cellular potential.
+Giving it up accelerates aging.
+
+#### Why Crystals Cannot Be Mined
+
+Crystals are NOT isolated objects.
+
+They are **anchored ecosystems** that fail instantly if tampered with.
+ - Solari Crystal
+   * The “Energy Roots” extend across kilometers.
+   * Cutting or mining them causes **root-shock**, instantly destabilizing the entire network.
+ - Noctis Crystal
+   * The crystal network is a **neurally-linked cluster** connected to a deep core.
+   * Removing a shard collapses the lattice and causes **stress feedback loops**, like cutting nerves connected to a brain.
+ - Combined Result:
+   - Mining = **Instant destabilization → catastrophic implosion → mass destruction.**
+
+This historical fact is known due to ancient civilizations attempting it and causing continent-level disaster.
+
+Thus, culturally and scientifically, **nobody mines crystals anymore**.
+
+#### Implosion Events Explained (500-Year Cycle)
+
+When stress exceeds structural tolerance:
+
+ - **Solari Crystal Implosion**
+   * Roots flash-vaporize into pillars of pure light.
+   * A radius of blinding radiance burns all matter.
+   * The lattice collapses inward like a dying star.
+ - **Noctis Crystal Implosion**
+   * The underground network collapses.
+   * A void pulse sucks matter into the core point.
+   * Reality temporarily “thins,” causing shadow anomalies.
+
+**Cycle is ~500 years**, varying by:
+* natural ambient energy fluctuations
+* how severely people overuse crystal power
+* how much life-force stabilization was performed
+
+No race lives long enough to experience two implosions, maintaining lore integrity.
+
+---
+
+#### Racial Interaction With the Unified System
+
+ - **Solari (Light People)**
+   * Efficient at *light-force stabilization*
+   * Lose life years faster when they stabilize
+   * Can maintain their own crystal through root rituals
+   * Avoid descending into the Noctis network
+ - **Noctari (Shadow People)**
+   * Longest lifespan but still cannot outlive two implosions
+   * Most efficient at *pressure venting*
+   * Can navigate crystal tunnels to reach stress nodes
+   * Cannot stabilize via light-runes
+ - **Umbrakine (Hybrid Race)**
+   * No crystal of their own
+   * Balance-aspected life force is **universally compatible**, but weaker
+   * Can assist both races
+   * Less lifespan reduction per sacrifice
+   * Often serve as neutral mediators or maintainers
+
+#### **Failure (Implosion)**
+
+If stress maxes out → catastrophic event → region changes → story branches.
+
+---
 
 ### Sources of Crystal Stress
 
