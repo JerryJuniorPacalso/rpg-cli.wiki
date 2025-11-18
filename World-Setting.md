@@ -743,6 +743,8 @@ In Solari zones → excessive radiant order overwrites the body.
 In Noctis zones → excessive entropy breaks down the body.
 In Umbrakine → imbalance between both forces causes hybrid deformities.
 
+---
+
 # 🧬 **The Three Races of Terea**
 
 ## 🌞 **Solari (East)**
