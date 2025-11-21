@@ -1,26 +1,26 @@
-# **SOLARI CLASS TREE (Light-Attuned)**
+# SOLARI CLASS TREE (Light-Attuned)
 
-## **Starter Classes**
+## Starter Classes
 
-### **1. Light Adept**
+### 1. Light Adept
 
 Basic beam control & light projection.
 
-### **2. Sun Sentry**
+### 2. Sun Sentry
 
 Basic shields & protective barriers.
 
-### **3. Root Tender**
+### 3. Root Tender
 
 Basic crystal-root maintenance & life-force rituals.
 
 ---
 
-## **Advanced Classes**
+## Advanced Classes
 
-### **From Light Adept →**
+### From Light Adept →
 
-#### **A1. Radiant Channeler**
+#### A1. Radiant Channeler
 
 Long-range coherent beam specialist.
 
@@ -28,7 +28,7 @@ Long-range coherent beam specialist.
 * Solar Lances
 * Channel Overload
 
-#### **A2. Lumen Artisan**
+#### A2. Lumen Artisan
 
 Energy shaping & light constructs.
 
@@ -38,9 +38,9 @@ Energy shaping & light constructs.
 
 ---
 
-### **From Sun Sentry →**
+### From Sun Sentry →
 
-#### **B1. Lumin Warder**
+#### B1. Lumin Warder
 
 Heavy shielding + area protection.
 
@@ -48,7 +48,7 @@ Heavy shielding + area protection.
 * Reflective walls
 * Hard-light armor
 
-#### **B2. Solar Breaker**
+#### B2. Solar Breaker
 
 Hybrid offense-defense (shield-bash style).
 
@@ -58,9 +58,9 @@ Hybrid offense-defense (shield-bash style).
 
 ---
 
-### **From Root Tender →**
+### From Root Tender →
 
-#### **C1. Dawnheart Sacrist**
+#### C1. Dawnheart Sacrist
 
 Life-force stabilizer & ritualist.
 
@@ -68,7 +68,7 @@ Life-force stabilizer & ritualist.
 * Root harmonization
 * Stress purging rites
 
-#### **C2. Crystal Cartographer**
+#### C2. Crystal Cartographer
 
 Crystal-root navigation & hazard identification.
 
@@ -78,11 +78,11 @@ Crystal-root navigation & hazard identification.
 
 ---
 
-## **Evolved Classes (Final Tier)**
+## Evolved Classes (Final Tier)
 
-### **From Radiant Channeler →**
+### From Radiant Channeler →
 
-#### **Solar Flare Archon**
+#### Solar Flare Archon
 
 Master of large-scale beam manipulation.
 
@@ -92,9 +92,9 @@ Master of large-scale beam manipulation.
 
 ---
 
-### **From Lumen Artisan →**
+### From Lumen Artisan →
 
-#### **Aurora Architect**
+#### Aurora Architect
 
 Creates complex metaphysical light structures.
 
@@ -104,9 +104,9 @@ Creates complex metaphysical light structures.
 
 ---
 
-### **From Lumin Warder →**
+### From Lumin Warder →
 
-#### **Aegis Paragon**
+#### Aegis Paragon
 
 Unbreakable radiant defender.
 
@@ -116,9 +116,9 @@ Unbreakable radiant defender.
 
 ---
 
-### **From Solar Breaker →**
+### From Solar Breaker →
 
-#### **Helios Vanguard**
+#### Helios Vanguard
 
 Mobile frontline paladin-style brawler.
 
@@ -154,7 +154,7 @@ Sees stress flows and future implosion lines.
 
 # NOCTARI CLASS TREE (Dark-Attuned)
 
-## 🌱 Starter Classes
+## Starter Classes
 
 ### 1. Shadow Initiate
 
@@ -170,11 +170,11 @@ Explores Noctis underground crystal network.
 
 ---
 
-## **Advanced Classes**
+## Advanced Classes
 
-### **From Shadow Initiate →**
+### From Shadow Initiate →
 
-#### **A1. Void Conductor**
+#### A1. Void Conductor
 
 Dark-energy shaping and compressed blasts.
 
@@ -182,7 +182,7 @@ Dark-energy shaping and compressed blasts.
 * Shadow bolts
 * Condensed-impact waves
 
-#### **A2. Shade Trickster**
+#### A2. Shade Trickster
 
 Mobility and illusions.
 
@@ -190,11 +190,12 @@ Mobility and illusions.
 * Blink-step
 * Projection misdirection
 
+
 ---
 
-### **From Night Shieldbearer →**
+### From Night Shieldbearer →
 
-#### **B1. Night Aegis**
+#### B1. Night Aegis
 
 Dense shadow barriers and anti-light fields.
 
@@ -202,7 +203,7 @@ Dense shadow barriers and anti-light fields.
 * Nullification wall
 * Dense warding
 
-#### **B2. Eclipse Stalker**
+#### B2. Eclipse Stalker
 
 Defensive assassin that uses shadow armor.
 
@@ -212,9 +213,9 @@ Defensive assassin that uses shadow armor.
 
 ---
 
-### **From Depths Handler →**
+### From Depths Handler →
 
-#### **C1. Abyssal Purifier**
+#### C1. Abyssal Purifier
 
 Cleans and stabilizes stressed nodes via life-force rites.
 
@@ -222,7 +223,7 @@ Cleans and stabilizes stressed nodes via life-force rites.
 * Node purging
 * Crystalline shadow rites
 
-#### **C2. Rift Surveyor**
+#### C2. Rift Surveyor
 
 Dungeon navigator & hazard scout.
 
@@ -230,13 +231,14 @@ Dungeon navigator & hazard scout.
 * Safe-tunnel creation
 * Collapse prediction
 
+
 ---
 
-## **Evolved Classes (Final Tier)**
+## Evolved Classes (Final Tier)
 
-### **From Void Conductor →**
+### From Void Conductor →
 
-#### **Abyss Monarch**
+#### Abyss Monarch
 
 Master of destructive dark coherence.
 
@@ -246,9 +248,9 @@ Master of destructive dark coherence.
 
 ---
 
-### **From Shade Trickster →**
+### From Shade Trickster →
 
-#### **Night Mirage Weaver**
+#### Night Mirage Weaver
 
 Reality-bending shadow illusions.
 
@@ -258,9 +260,9 @@ Reality-bending shadow illusions.
 
 ---
 
-### **From Night Aegis →**
+### From Night Aegis →
 
-#### **Umbra Bastion**
+#### Umbra Bastion
 
 Absolute defensive anchor.
 
@@ -270,9 +272,9 @@ Absolute defensive anchor.
 
 ---
 
-### **From Eclipse Stalker →**
+### From Eclipse Stalker →
 
-#### **Moonless Reaper**
+#### Moonless Reaper
 
 Inverted-defense assassin.
 
@@ -282,9 +284,9 @@ Inverted-defense assassin.
 
 ---
 
-### **From Abyssal Purifier →**
+### From Abyssal Purifier →
 
-#### **Corebound Anchor**
+#### Corebound Anchor
 
 Sacrifices lifespan to stabilize underground core.
 
@@ -293,6 +295,7 @@ Sacrifices lifespan to stabilize underground core.
 * Deathless vigil state
 
 ---
+
 
 ### From Rift Surveyor →
 
