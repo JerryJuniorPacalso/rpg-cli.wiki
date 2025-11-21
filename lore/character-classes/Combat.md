@@ -1,6 +1,6 @@
-# 🌞 **SOLARI CLASS TREE (Light-Attuned)**
+# **SOLARI CLASS TREE (Light-Attuned)**
 
-## **🌱 Starter Classes**
+## **Starter Classes**
 
 ### **1. Light Adept**
 
@@ -16,7 +16,7 @@ Basic crystal-root maintenance & life-force rituals.
 
 ---
 
-## **🌿 Advanced Classes**
+## **Advanced Classes**
 
 ### **From Light Adept →**
 
@@ -78,11 +78,11 @@ Crystal-root navigation & hazard identification.
 
 ---
 
-## **🌞 Evolved Classes (Final Tier)**
+## **Evolved Classes (Final Tier)**
 
 ### **From Radiant Channeler →**
 
-#### ⭐ **Solar Flare Archon**
+#### **Solar Flare Archon**
 
 Master of large-scale beam manipulation.
 
@@ -94,7 +94,7 @@ Master of large-scale beam manipulation.
 
 ### **From Lumen Artisan →**
 
-#### ⭐ **Aurora Architect**
+#### **Aurora Architect**
 
 Creates complex metaphysical light structures.
 
@@ -106,7 +106,7 @@ Creates complex metaphysical light structures.
 
 ### **From Lumin Warder →**
 
-#### ⭐ **Aegis Paragon**
+#### **Aegis Paragon**
 
 Unbreakable radiant defender.
 
@@ -118,7 +118,7 @@ Unbreakable radiant defender.
 
 ### **From Solar Breaker →**
 
-#### ⭐ **Helios Vanguard**
+#### **Helios Vanguard**
 
 Mobile frontline paladin-style brawler.
 
@@ -128,9 +128,9 @@ Mobile frontline paladin-style brawler.
 
 ---
 
-### **From Dawnheart Sacrist →**
+### From Dawnheart Sacrist →
 
-#### ⭐ **Living Beacon**
+#### Living Beacon
 
 Channel life-force so efficiently they **extend** others’ lifespans.
 
@@ -140,9 +140,9 @@ Channel life-force so efficiently they **extend** others’ lifespans.
 
 ---
 
-### **From Crystal Cartographer →**
+### From Crystal Cartographer →
 
-#### ⭐ **Lightpath Oracle**
+#### Lightpath Oracle
 
 Sees stress flows and future implosion lines.
 
@@ -152,25 +152,25 @@ Sees stress flows and future implosion lines.
 
 ---
 
-# 🌑 **NOCTARI CLASS TREE (Dark-Attuned)**
+# NOCTARI CLASS TREE (Dark-Attuned)
 
-## **🌱 Starter Classes**
+## 🌱 Starter Classes
 
-### **1. Shadow Initiate**
+### 1. Shadow Initiate
 
 Basic dark-channeling & shadow shaping.
 
-### **2. Night Shieldbearer**
+### 2. Night Shieldbearer
 
 Basic diffuse shadow defenses.
 
-### **3. Depths Handler**
+### 3. Depths Handler
 
 Explores Noctis underground crystal network.
 
 ---
 
-## **🌿 Advanced Classes**
+## **Advanced Classes**
 
 ### **From Shadow Initiate →**
 
@@ -236,7 +236,7 @@ Dungeon navigator & hazard scout.
 
 ### **From Void Conductor →**
 
-#### ⭐ **Abyss Monarch**
+#### **Abyss Monarch**
 
 Master of destructive dark coherence.
 
@@ -248,7 +248,7 @@ Master of destructive dark coherence.
 
 ### **From Shade Trickster →**
 
-#### ⭐ **Night Mirage Weaver**
+#### **Night Mirage Weaver**
 
 Reality-bending shadow illusions.
 
@@ -260,7 +260,7 @@ Reality-bending shadow illusions.
 
 ### **From Night Aegis →**
 
-#### ⭐ **Umbra Bastion**
+#### **Umbra Bastion**
 
 Absolute defensive anchor.
 
@@ -272,7 +272,7 @@ Absolute defensive anchor.
 
 ### **From Eclipse Stalker →**
 
-#### ⭐ **Moonless Reaper**
+#### **Moonless Reaper**
 
 Inverted-defense assassin.
 
@@ -284,7 +284,7 @@ Inverted-defense assassin.
 
 ### **From Abyssal Purifier →**
 
-#### ⭐ **Corebound Anchor**
+#### **Corebound Anchor**
 
 Sacrifices lifespan to stabilize underground core.
 
@@ -294,9 +294,9 @@ Sacrifices lifespan to stabilize underground core.
 
 ---
 
-### **From Rift Surveyor →**
+### From Rift Surveyor →
 
-#### ⭐ **Depthseer Oracle**
+#### Depthseer Oracle
 
 Sees the entire Noctis network at once.
 
@@ -306,29 +306,29 @@ Sees the entire Noctis network at once.
 
 ---
 
-# 🌓 **UMBRAKINE CLASS TREE (Hybrid Race)**
+# UMBRAKINE CLASS TREE (Hybrid Race)
 
-## **🌱 Starter Classes**
+## Starter Classes
 
-### **1. Flux Novice**
+### 1. Flux Novice
 
 Basic switching between light & dark paths.
 
-### **2. Hybrid Scout**
+### 2. Hybrid Scout
 
 Mobility & energy-sense.
 
-### **3. Tide Stabilizer**
+### 3. Tide Stabilizer
 
 Basic stress reduction for *both* crystals.
 
 ---
 
-## **🌿 Advanced Classes**
+## Advanced Classes
 
-### **From Flux Novice →**
+### From Flux Novice →
 
-#### **A1. Flux Bender**
+#### A1. Flux Bender
 
 Instant switching between beam and shield.
 
@@ -336,7 +336,7 @@ Instant switching between beam and shield.
 * Rapid-shift stance
 * Mixed polarity blasts
 
-#### **A2. Rift Dancer**
+#### A2. Rift Dancer
 
 Mobility + burst moves.
 
@@ -346,9 +346,9 @@ Mobility + burst moves.
 
 ---
 
-### **From Hybrid Scout →**
+### From Hybrid Scout →
 
-#### **B1. Spectrum Arbalist**
+#### B1. Spectrum Arbalist
 
 Ranged hybrid caster.
 
@@ -356,7 +356,7 @@ Ranged hybrid caster.
 * Twilight blasts
 * Hybrid detonation
 
-#### **B2. Phase Runner**
+#### B2. Phase Runner
 
 Fast envoy.
 
@@ -366,9 +366,9 @@ Fast envoy.
 
 ---
 
-### **From Tide Stabilizer →**
+### From Tide Stabilizer →
 
-#### **C1. Stressbreaker**
+#### C1. Stressbreaker
 
 Reduces stress of both crystals.
 
@@ -376,7 +376,7 @@ Reduces stress of both crystals.
 * Node re-balancing
 * Mixed polarity rites
 
-#### **C2. Balance Scribe**
+#### C2. Balance Scribe
 
 Record-keepers & ritual engineers.
 
@@ -386,11 +386,11 @@ Record-keepers & ritual engineers.
 
 ---
 
-## **🌟 Evolved Classes (Final Tier)**
+## Evolved Classes (Final Tier)
 
-### **From Flux Bender →**
+### From Flux Bender →
 
-#### ⭐ **Polarity Avatar**
+#### Polarity Avatar
 
 Full mastery of opposite energies.
 
@@ -400,9 +400,9 @@ Full mastery of opposite energies.
 
 ---
 
-### **From Rift Dancer →**
+### From Rift Dancer →
 
-#### ⭐ **Chrono Skipper**
+#### Chrono Skipper
 
 Temporal flickering mobility.
 
@@ -412,9 +412,9 @@ Temporal flickering mobility.
 
 ---
 
-### **From Spectrum Arbalist →**
+### From Spectrum Arbalist →
 
-#### ⭐ **Twilight Harbinger**
+#### Twilight Harbinger
 
 Elemental hybrid ranged dominance.
 
@@ -424,9 +424,9 @@ Elemental hybrid ranged dominance.
 
 ---
 
-### **From Phase Runner →**
+### From Phase Runner →
 
-#### ⭐ **Dimensional Courier**
+#### Dimensional Courier
 
 Space-folding traversal.
 
@@ -436,9 +436,9 @@ Space-folding traversal.
 
 ---
 
-### **From Stressbreaker →**
+### From Stressbreaker →
 
-#### ⭐ **Equinox Anchor**
+#### Equinox Anchor
 
 Ultimate stabilizer.
 
@@ -448,9 +448,9 @@ Ultimate stabilizer.
 
 ---
 
-### **From Balance Scribe →**
+### From Balance Scribe →
 
-#### ⭐ **Twinlight Oracle**
+#### Twinlight Oracle
 
 Hybrid of Lightpath and Depthseer.
 

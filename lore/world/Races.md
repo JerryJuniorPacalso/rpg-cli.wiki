@@ -8,7 +8,7 @@
 * First race tasked with maintaining crystal energy and spreading life.
 * Religion: **Radiant Path**, emphasizing light, order, and moral clarity.
 
-### **Lifespan**
+### Lifespan
 
 * 150–180 years.
 * Sacrificing life-force shortens personal lifespan but stabilizes the Light Crystal.

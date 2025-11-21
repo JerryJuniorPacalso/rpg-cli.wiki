@@ -184,7 +184,7 @@ No race lives long enough to experience two implosions, maintaining lore integri
    * Less lifespan reduction per sacrifice
    * Often serve as neutral mediators or maintainers
 
-#### **Failure (Implosion)**
+#### Failure (Implosion)
 
 If stress maxes out → catastrophic event → region changes → story branches.
 
@@ -337,7 +337,7 @@ Crystals require their full structure to remain intact.
 **Form Factor:** *Clustered Underground Crystal Network with a Deep Core*
 (Creates a multi-level subterranean “dungeon”)
 
-#### **How Stress Works**
+#### How Stress Works
 * Energy flows from the **Core Crystal** through tunnels to smaller cluster nodes.
 * Over time, energy density rises → stress accumulates in nodes and conduits.
 * Using the energy (shadow magic, abilities) adds spike stress across the network.
@@ -507,13 +507,13 @@ Implosions reshape large regions for centuries.
 
 Both crystal types undergo **reset**:
 
-#### **Solari Crystal Reset**
+#### Solari Crystal Reset
 
 * Core collapses → forms a “Solar Cinder”
 * Over centuries, energy roots regrow outward
 * A new crystal tree slowly re-forms
 
-#### **Noctis Crystal Reset**
+#### Noctis Crystal Reset
 
 * Core compresses → forms a “Void Seed”
 * Shadow network regrows like fungal mycelium

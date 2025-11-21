@@ -18,15 +18,15 @@ Each branch has unique **Solari / Noctari / Umbrakine specializations**.
 
 ### Starter Classes
 
-#### **1. Root Tender (Solari)**
+#### 1. Root Tender (Solari)
 
 Basic calming of surface roots, minor stress reduction.
 
-#### **2. Depths Handler (Noctari)**
+#### 2. Depths Handler (Noctari)
 
 Basic monitoring of underground nodes & energy veins.
 
-#### **3. Tide Stabilizer (Umbrakine)**
+#### 3. Tide Stabilizer (Umbrakine)
 
 Basic mixed-polarity balancing rituals.
 
@@ -34,7 +34,7 @@ Basic mixed-polarity balancing rituals.
 
 ### Advanced Classes
 
-#### **A. Crystal Harmonizer**
+#### A. Crystal Harmonizer
 
 Balances energy flows in a local zone.
 Skills:
@@ -43,7 +43,7 @@ Skills:
 * Stress pulse suppression
 * Root/node lubrication
 
-#### **B. Node Purifier**
+#### B. Node Purifier
 
 Removes corruption & unstable buildup.
 Skills:
@@ -52,7 +52,7 @@ Skills:
 * Overcharge extraction
 * Implosion-delay rituals
 
-#### **C. Polarity Alchemist (Umbrakine)**
+#### C. Polarity Alchemist (Umbrakine)
 
 Uses opposite energy to undo stress buildups.
 Skills:
@@ -98,15 +98,15 @@ Skills:
 
 ### Starter Classes
 
-#### **1. Stress Scout**
+#### 1. Stress Scout
 
 Basic stress spotting, hazard recognition.
 
-#### **2. Cavern Runner (Noctari)**
+#### 2. Cavern Runner (Noctari)
 
 Navigates Noctis tunnels safely.
 
-#### **3. Path Finder (Solari)**
+#### 3. Path Finder (Solari)
 
 Walks surface root-lattices without stress amplification.
 
@@ -114,7 +114,7 @@ Walks surface root-lattices without stress amplification.
 
 ### Advanced Classes
 
-#### **A. Crystal Cartographer (Solari)**
+#### A. Crystal Cartographer (Solari)
 
 Creates accurate maps of root layouts.
 Skills:
@@ -123,7 +123,7 @@ Skills:
 * Stress hotspot marking
 * Safe-route optimization
 
-#### **B. Rift Surveyor (Noctari)**
+#### B. Rift Surveyor (Noctari)
 
 Maps caverns and predict collapses.
 Skills:
@@ -132,7 +132,7 @@ Skills:
 * Fold detection
 * Void resonance analysis
 
-#### **C. Stress Monitor (All races)**
+#### C. Stress Monitor (All races)
 
 Tool-based diagnostics.
 Skills:
@@ -178,15 +178,15 @@ Skills:
 
 ### Starter Classes
 
-#### **1. Energy Weaver**
+#### 1. Energy Weaver
 
 Creates small energy-infused items.
 
-#### **2. Conduit Crafter**
+#### 2. Conduit Crafter
 
 Builds pipes, wires, and lattices that channel crystal energy.
 
-#### **3. Root Mason / Cavern Shaper**
+#### 3. Root Mason / Cavern Shaper
 
 Builds structures integrated with the root or network.
 
@@ -194,7 +194,7 @@ Builds structures integrated with the root or network.
 
 ### Advanced Classes
 
-#### **A. Resonance Architect**
+#### A. Resonance Architect
 
 Builds crystal-safe structures.
 Skills:
@@ -203,7 +203,7 @@ Skills:
 * Ritual platforms
 * Conduit optimization
 
-#### **B. Aether Mechanist**
+#### B. Aether Mechanist
 
 Crystal-powered tech & machinery.
 Skills:
@@ -212,7 +212,7 @@ Skills:
 * Light/dark engine tuning
 * Energy weapon frameworks
 
-#### **C. Bio-Conduit Crafter**
+#### C. Bio-Conduit Crafter
 
 Fuses crystal energy with organic materials.
 Skills:
@@ -258,15 +258,15 @@ Skills:
 
 ### Starter Classes
 
-#### **1. Beast Handler**
+#### 1. Beast Handler
 
 Basic mutated-creature care.
 
-#### **2. Energy Herbalist**
+#### 2. Energy Herbalist
 
 Studies plants affected by crystal fields.
 
-#### **3. Field Naturalist**
+#### 3. Field Naturalist
 
 Identifies crystal-induced fauna changes.
 
@@ -274,7 +274,7 @@ Identifies crystal-induced fauna changes.
 
 ### Advanced Classes
 
-#### **A. Beast Warden**
+#### A. Beast Warden
 
 Handles mutated monsters near crystal zones.
 Skills:
@@ -283,7 +283,7 @@ Skills:
 * Mutation diagnosis
 * Combat suppression fields
 
-#### **B. Aether Biologist**
+#### B. Aether Biologist
 
 Studies energy influence on living beings.
 Skills:
@@ -292,7 +292,7 @@ Skills:
 * Biological charge readings
 * Beast stress detection
 
-#### **C. Crystal Ecologist**
+#### C. Crystal Ecologist
 
 Maintains healthy environments near crystals.
 Skills:
@@ -329,15 +329,15 @@ Skills:
 
 ### Starter Classes
 
-#### **1. Essence Scribe**
+#### 1. Essence Scribe
 
 Basic ritual recording & energy notation.
 
-#### **2. Lore Keeper**
+#### 2. Lore Keeper
 
 Maintains historical accounts of implosions.
 
-#### **3. Field Recorder**
+#### 3. Field Recorder
 
 Logs stress readings and environmental data.
 
@@ -345,7 +345,7 @@ Logs stress readings and environmental data.
 
 ### Advanced Classes
 
-#### **A. Balance Scribe (Umbrakine)**
+#### A. Balance Scribe (Umbrakine)
 
 Designs mixed-polarity rituals.
 Skills:
@@ -354,7 +354,7 @@ Skills:
 * Renewal ceremonies
 * Stress inversion scripts
 
-#### **B. Ritual Engineer**
+#### B. Ritual Engineer
 
 Builds ritual structures & tools.
 Skills:
@@ -363,7 +363,7 @@ Skills:
 * Resonance pylons
 * Rune amplification
 
-#### **C. Archivist Scholar**
+#### C. Archivist Scholar
 
 Maintains cross-race documentation.
 Skills:
@@ -394,7 +394,7 @@ Skills:
 * Life-force latticework
 * System-wide balancing rites
 
-#### ⭐ **Twinlight Oracle**
+#### Twinlight Oracle
 
 (Shares with Navigation / Foresight but also a scribe-class evolution)
 
@@ -404,15 +404,15 @@ Skills:
 
 ### Starter Classes
 
-#### **1. Crystal Medic**
+#### 1. Crystal Medic
 
 Treats overcharged injuries.
 
-#### **2. Mediator**
+#### 2. Mediator
 
 Handles Solari–Noctari–Umbrakine conflicts.
 
-#### **3. Tradesmith**
+#### 3. Tradesmith
 
 Works with energy-infused goods.
 
@@ -420,7 +420,7 @@ Works with energy-infused goods.
 
 ### Advanced Classes
 
-#### **A. Life-Force Healer**
+#### A. Life-Force Healer
 
 Uses diffuse energy to heal bodies.
 Skills:
@@ -429,7 +429,7 @@ Skills:
 * Channel reconstruction
 * Safe decontamination
 
-#### **B. Energy Negotiator**
+#### B. Energy Negotiator
 
 Specializes in treaties about crystal access.
 Skills:
@@ -438,7 +438,7 @@ Skills:
 * Stress-management contract drafting
 * Ritual-trade agreements
 
-#### **C. Master Artisan**
+#### C. Master Artisan
 
 Creates high-tier energy items.
 Skills:
@@ -482,7 +482,7 @@ Skills:
 
 # 7. COOKING SKILL TREE
 
-### **Theme:** Cooking in Terea is not just culinary—it's *energetic bio-alchemy*.
+### Theme: Cooking in Terea is not just culinary—it's *energetic bio-alchemy*.
 
 Ingredients carry **Light, Shadow, or Neutral energy**, and proper cooking can stabilize energy, infuse buffs, or remove impurities that could otherwise create stress-build-up or mutations.
 
@@ -504,11 +504,11 @@ Monster meat and crystal-polluted plants must be prepared safely to avoid harmfu
 
 # STARTER COOKING CLASSES
 
-## **1. Home Cook**
+## 1. Home Cook
 
 Basic food prep using everyday ingredients. Learns fundamentals of taste and safe energy handling.
 
-### **Starter Skills**
+### Starter Skills
 
 * **Basic Energy Handling** – Understand Light / Shadow / Neutral energy in food.
 * **Temperature Discipline** – Prevents accidental energy leaks when heating.
@@ -517,11 +517,11 @@ Basic food prep using everyday ingredients. Learns fundamentals of taste and saf
 
 ---
 
-## **2. Forager / Gatherer Cook**
+## 2. Forager / Gatherer Cook
 
 Specializes in harvesting ingredients from fields, forests, Solari root-zones, and Noctis caverns.
 
-### **Starter Skills**
+### Starter Skills
 
 * **Energy Sensing** – Identify energy-rich edible materials.
 * **Safe Harvesting** – Avoid mutant nodes or reactive growths.
@@ -530,11 +530,11 @@ Specializes in harvesting ingredients from fields, forests, Solari root-zones, a
 
 ---
 
-## **3. Street Vendor / Camp Cook**
+## 3. Street Vendor / Camp Cook
 
 Makes convenient, fast meals for travelers and caravans.
 
-### **Starter Skills**
+### Starter Skills
 
 * **Batch Cooking** – Prepare multiple servings with reduced cost.
 * **Energy-Stabilized Snacks** – Prevent energy spikes during long trips.
@@ -545,11 +545,11 @@ Makes convenient, fast meals for travelers and caravans.
 
 # ADVANCED COOKING CLASSES
 
-## **4. Crystal Gastronomist**
+## 4. Crystal Gastronomist
 
 Cooks using controlled crystal-based heat, light, or resonance.
 
-### **Advanced Skills**
+### Advanced Skills
 
 * **Crystal-Heat Techniques** – Use soft light pulses to sear or crystallize food.
 * **Energy Infusion I** – Add controlled Light/Shadow energy for temporary stat boosts.
@@ -558,11 +558,11 @@ Cooks using controlled crystal-based heat, light, or resonance.
 
 ---
 
-## **5. Preservation Master**
+## 5. Preservation Master
 
 Expert in curing, fermenting, and stabilizing high-energy ingredients.
 
-### **Advanced Skills**
+### Advanced Skills
 
 * **Energy Fermentation** – Create special brews that enhance classes.
 * **Purification Methods** – Remove corruption / mutation energy.
@@ -571,11 +571,11 @@ Expert in curing, fermenting, and stabilizing high-energy ingredients.
 
 ---
 
-## **6. Beast Cuisine Specialist**
+## 6. Beast Cuisine Specialist
 
 Focuses on cooking monsters and mutated wildlife safely.
 
-### **Advanced Skills**
+### Advanced Skills
 
 * **Mutation Detox** – Eliminate harmful crystal-overload energy.
 * **Adaptive Butchery** – Break down crystalline organs safely.
@@ -586,11 +586,11 @@ Focuses on cooking monsters and mutated wildlife safely.
 
 # EVOLVED COOKING CLASSES
 
-## **7. Energetic Chef (Peak Culinary Alchemist)**
+## 7. Energetic Chef (Peak Culinary Alchemist)
 
 Food acts like temporary **energy-techniques** for the body.
 
-### **Evolved Skills**
+### Evolved Skills
 
 * **Energy Infusion II** – Add precise Light/Shadow patterns for specialized buffs.
 * **Skill-Enhancing Meals** – Temporarily upgrade class abilities.
@@ -599,11 +599,11 @@ Food acts like temporary **energy-techniques** for the body.
 
 ---
 
-## **8. Crystal Sommelier**
+## 8. Crystal Sommelier
 
 Masters fermentation, drinks, and liquid energy cuisine.
 
-### **Evolved Skills**
+### Evolved Skills
 
 * **Energy-distilled Elixirs** – High-level temporary stat boosts.
 * **Dual-Energy Drinks** – Combine Light + Shadow safely (rare Umbrakine specialty).
@@ -612,11 +612,11 @@ Masters fermentation, drinks, and liquid energy cuisine.
 
 ---
 
-## **9. Life-Force Culinarian (Sacrificial Chef)**
+## 9. Life-Force Culinarian (Sacrificial Chef)
 
 A forbidden or revered class that ties food to **life-force stabilizing rituals**.
 
-### **Evolved Skills**
+### Evolved Skills
 
 * **Life-Force Binding Broth** – Helps crystal maintainers recover safely.
 * **Vitality Exchange Meals** – Reduce crystal stress at personal cost.

@@ -75,7 +75,7 @@ High stress in Noctis crystals causes **entropy blooms**—fields of corrupted s
 
 ### Common Noctis Mutants
 
-#### **1. Hollow Fauna**
+#### 1. Hollow Fauna
 
 Animals whose insides collapse into void pockets:
 * Appear emaciated
