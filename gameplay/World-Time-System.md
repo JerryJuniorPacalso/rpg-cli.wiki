@@ -1,7 +1,3 @@
-Below is a polished, complete system for your time-based world-movement mechanics that ties directly into the Solara Crystal’s stress accumulation and the pacing of your JRPG.
-
----
-
 # World Time System — Design Overview
 
 Time is a core mechanic. Everything the player does advances time, and time = **crystal stress**. This creates constant tension between exploration, survival, and responsibility to the crystal.
