@@ -1,170 +1,32 @@
 Welcome to the rpg-cli wiki!
 
-# Documentation Guide
+# rpg-cli.wiki — Repository Index
 
-## Wiki vs /docs
+This is an index of all Markdown content in this wiki. Each entry links to the file and includes a one-line summary. Use it as a navigable map when browsing or editing the project.
 
-| Purpose                             | Repo Markdown | GitHub Wiki |
-| ----------------------------------- | ------------- | ----------- |
-| Technical docs tied to code         | ✅ Yes        | ❌ No       |
-| Architecture decisions              | ✅ Yes        | Optional    |
-| Tutorials for players               | ❌ No         | ✅ Yes      |
-| Long documents / narrative content  | ❌ No         | ✅ Yes      |
-| Team-internal design notes          | Optional      | Optional    |
-| Release-specific documentation      | ✅ Yes        | ❌ No       |
-| Public-facing general documentation | Optional      | ✅ Yes      |
+---
 
+## Root files
 
-## Sequence Diagram Guide
+- [Home.md](Home.md): Project entry and high-level overview.
+- [Possible-stories.md](Possible-stories.md): Campaign seeds, plot hooks, and adventure prompts tied to crystal events.
+- [Monster-Classification-Table.md](Monster-Classification-Table.md): Tabular monster stats and classification for quick lookup.
+- [In‐game-system-‐-Terea-Bestiary.md](In%E2%80%AFgame-system-%E2%80%98-%E2%80%93-Terea-Bestiary.md): Canon bestiary entries and creature lore.
 
-### Core Components of a sequence diagram
+## Lore & deep content
 
-1. **Actors**
+### `lore/world/`
+- [lore/world/Setting.md](lore/world/Setting.md): Extended world-setting material and deep explanations of the crystal systems.
+- [lore/world/Races.md](lore/world/Races.md): Detailed cultural and biological notes for Solari, Noctari, and Umbrakine.
+- [lore/world/Map.md](lore/world/Map.md): Map notes, legends, and image resources.
+- [lore/world/Ecosystem.md](lore/world/Ecosystem.md): Ecology, food webs, and crystal-driven mutations.
 
-    External users or systems that interact with your system.  
-    Shown as stick figures or named boxes at the top.
+### `lore/character-classes/`
+- [lore/character-classes/Combat.md](lore/character-classes/Combat.md): Combat-class archetypes, example abilities, and race-specific notes.
+- [lore/character-classes/Non-Combat.md](lore/character-classes/Non-Combat.md): Non-combat master skill tree (maintenance, crafting, cooking, civic professions).
 
-    _Example:_
-    * Player
-    * External API
-    * User
+## Tools & contributor guidance
 
-1. **Objects / Participants / Lifelines**
+- [.github/copilot-instructions.md](.github/copilot-instructions.md): Contributor and AI agent guidance; includes key files and directory format notes.
 
-    Represent classes, components, or systems that send/receive messages.
-
-    _They appear as:_
-    * A name box at the top
-    * A dashed vertical line ↓ representing their lifetime
-
-    _Example:_
-    * GameLoop
-    * SceneManager
-    * MainMenuScene
-
-1. **Lifeline**
-
-    The dashed vertical line under each participant that shows existence over time.
-
-1. **Activation / Execution Bars**
-
-    Thin rectangles on lifelines showing when an object is active (processing a message).  
-
-    _Used to indicate the duration of:_
-    * method execution
-    * computations
-    * waiting for responses
-
-1. **Synchronous Messages**
-
-    Regular method calls.  
-    Drawn with a solid line + filled arrowhead.  
-
-    _Example:_  
-    `GameLoop -> Scene: render()`
-
-1. **Return Messages**
-
-    Indicate a return value or completion.
-    Drawn with a dashed line + open arrowhead.
-
-    _Example:_  
-    `Scene --> GameLoop: nextScene`
-
-1. **Asynchronous Messages**
-
-    Represent parallel or async actions.  
-    Shown as solid line + open arrowhead.
-
-    _Used for:_  
-    * events
-    * callbacks
-    * message queues
-
-1. **Self Messages**
-
-    When a participant calls a method on itself.  
-    Looping arrow back to its own lifeline.
-
-    _Example:_  
-    `GameLoop -> GameLoop: stop()`
-
-1. **Blocks / Combined Fragments**
-
-    These represent logic:
-    * alt  
-    Mutually exclusive branches (if/else).  
-    * opt  
-    Optional (like an if without else).  
-    * loop  
-    Repeating logic (like a while loop).  
-    * par  
-    Parallel behavior.  
-
-    _Example:_
-    ~~~
-    alt input is Exit
-        stop()
-    else
-        process
-    end
-    ~~~
-
-1. **Notes**
-
-    Annotations explaining logic.
-
-    Example:
-    * note right of Scene: render UI
-
-1. **Destroy marker (X)**
-
-    Shows object termination.
-
-### Sample Sequence Diagram
-
-```mermaid
-sequenceDiagram
-    actor User as Actor(User)
-    participant A as Object A
-    participant B as Object B
-    participant C as Object C
-
-    Note over User,A: Basic components of a sequence diagram
-    Note over B,C: Messages, lifelines, and fragments
-
-    User->>A: Synchronous Message<br/>methodCall()
-    A-->>User: Return Value
-
-    A->>A: Self Message<br/>selfOperation()
-
-    A->>B: Message to another object
-    B-->>A: response()
-
-    A--)C: Asynchronous Message
-
-    Note over A: Activation bar during execution
-
-    rect rgb(230,230,230)
-        Note over A,B: Combined fragments (control logic)
-        alt Condition true
-            A->>B: alt branch call
-        else Condition false
-            A->>C: else branch call
-        end
-    end
-
-    loop Repeated Behavior
-        B->>B: Loop processing
-    end
-
-    opt Optional Behavior
-        C->>A: optional callback
-    end
-
-    Note right of C: Notes can describe behavior
-
-    C->>C: cleanup()
-    C->>X: destroy
-
-```
+---
