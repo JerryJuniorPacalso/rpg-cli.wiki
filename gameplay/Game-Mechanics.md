@@ -1,13 +1,3 @@
-Here are **interesting JRPG gameplay mechanics** tailored specifically for your worldbuilding and the Solari–Noctari–Umbrakine crystal ecosystem:
-
----
-
-# Unique Gameplay Mechanics for Your JRPG
-
-Below are systems that reinforce lore, narrative themes, and player choice. They are grouped to reflect world structure, energy mechanics, classes, and crystal-based cosmology.
-
----
-
 # 1. Crystal Stress & World State System (Core Gameplay Loop)
 
 ### Crystal Stress Meter (World Timer)
