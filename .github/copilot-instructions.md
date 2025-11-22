@@ -9,7 +9,6 @@ This repository is a knowledge base for an RPG world, primarily composed of Mark
 
 ## Project-Specific Conventions
 - Use clear section headings (`#`, `##`, `###`) to organize content within each file.
-- Cross-reference related topics using Markdown links (e.g., `[Monster Classification Table](Monster-Classification-Table.md)`).
 - When adding new creatures, stories, or settings, follow the format and style of existing entries for consistency.
 - Avoid duplicating information across files; instead, link to canonical sources.
 - Use tables for structured data (e.g., monster stats, classifications).

@@ -9,9 +9,6 @@ This is an index of all Markdown content in this wiki. Each entry links to the f
 ## Root files
 
 - [Home.md](Home.md): Project entry and high-level overview.
-- [Possible-stories.md](Possible-stories.md): Campaign seeds, plot hooks, and adventure prompts tied to crystal events.
-- [Monster-Classification-Table.md](Monster-Classification-Table.md): Tabular monster stats and classification for quick lookup.
-- [In‐game-system-‐-Terea-Bestiary.md](In%E2%80%AFgame-system-%E2%80%98-%E2%80%93-Terea-Bestiary.md): Canon bestiary entries and creature lore.
  - [Documentation-Guide.md](Documentation-Guide.md): Repository documentation and authoring guidelines.
 
 ## Lore & deep content
