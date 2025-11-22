@@ -1,12 +1,11 @@
 1. Solari Focused
-   - Prologue, sudden appearance of monsters kills parents of protagonist
+   - Prologue, sudden appearance of monsters kills parents of protagonist when he was a kid
    - Intro, protagonist is an ophaned kid that watches the anticipated event where heroes depart from the capital to the crystal to "subjugate monsters". Protagonist wants to be part of the subjugation and be considered a "hero".
-   - Reveal the secret of Solari religion where the monster subjugation does not just aim to exterminate monsters but that they're using other Solari people to prevent implosion of the crystal, a tradition that has been done as long as history records show
-   - Protagonist ponders if it is morally right to sacrifice people in order to prevent the implosion of the crystal
-   - Protagonist then either accepts and participates in the selection of sacrifices since he despises monsters(ending 1)
-   - Or, protagonist finds a way of seeking help from hybrid races to mitigate the implosion, current bishop exposed and canned(ending 2)
-      - It will be later be revealed that receiving help from the hybrid race only slows down the implosion of the crystal and not decrease the stress (epiloque)
-      - Tease the existence of an opposite tribe, the noctari focused protagonist(teaser)
+   - After years of training under their mentor, the exam to promote them to a high ranking knight/maintainer happens. This includes the revelation that crystal maintenance requires lifespan or whole human life
+   - Protagonist ponders if it is morally right to sacrifice their owns life in order to prevent the implosion of the crystal
+   - Protagonist then either accepts and participates in the selection of sacrifices since he despises monsters
+   - Or, protagonist finds other ways of maintaining the crystal
+   - Epilogue, tease the existence of other races
 
 1. Noctari Focused
    - The tradition of the Noctari tribe is, at a certain age, to offer part of their lifespan to the crystal to prevent implosion
