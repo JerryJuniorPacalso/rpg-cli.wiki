@@ -9,7 +9,7 @@ This is an index of all Markdown content in this wiki. Each entry links to the f
 ## Root files
 
 - [Home.md](Home.md): Project entry and high-level overview.
- - [Documentation-Guide.md](Documentation-Guide.md): Repository documentation and authoring guidelines.
+- [Documentation-Guide.md](Documentation-Guide.md): Repository documentation and authoring guidelines.
 
 ## Lore & deep content
 
@@ -39,5 +39,6 @@ This is an index of all Markdown content in this wiki. Each entry links to the f
 
 - [.github/copilot-instructions.md](.github/copilot-instructions.md): Contributor and AI agent guidance; includes key files and directory format notes.
 - [development/Development-Guide.md](development/Development-Guide.md): Branching strategy (feature/tech), status flow, merge progression, PR checklist.
+- [development/Issue-management.md](development/Issue-management.md): GitHub Projects issue lifecycle (enhancement vs subtask, role prefixes, states, 5W1Y template, acceptance criteria).
 
 ---
