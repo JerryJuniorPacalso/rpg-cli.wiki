@@ -1,7 +1,5 @@
 # Solari Story — The Last Lattice
 
-# Solari Story — The Last Lattice
-
 ## Pitch
 
 An apprentice root-keeper uncovers the Radiant Path's secret: life-force stabilizations are used to relieve pressure in the Solara Crystal. Promoted to maintainer and sworn to secrecy, they must choose between duty, mechanical repair, or institutional reform.
