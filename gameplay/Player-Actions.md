@@ -1,14 +1,14 @@
-# **⏳ WORLD TIME SYSTEM — DESIGN OVERVIEW**
+# WORLD TIME SYSTEM — DESIGN OVERVIEW
 
 Time is a core mechanic. Everything the player does advances time, and time = **crystal stress**. This creates constant tension between exploration, survival, and responsibility to the crystal.
 
 ---
 
-# **1. TOWNS — TIME COST FOR LOCAL ACTIONS**
+# 1. TOWNS — TIME COST FOR LOCAL ACTIONS
 
 Every building is a *node* in the town. Moving between nodes costs time (small but accumulative).
 
-### **Examples**
+### Examples
 
 | Action                       | Time Cost                          |
 | ---------------------------- | ---------------------------------- |
@@ -29,11 +29,11 @@ The player *feels* that every small decision pushes the world closer to crisis, 
 
 ---
 
-# **2. WORLD MAP — TIME COST FOR TRAVEL**
+# 2. WORLD MAP — TIME COST FOR TRAVEL
 
 Movement between major locations on the overworld is node-to-node like **Fire Emblem Echoes** or **Octopath Traveler**, but each movement consumes time.
 
-### **Examples**
+### Examples
 
 | Route                                    | Time Cost                              |
 | ---------------------------------------- | -------------------------------------- |
@@ -51,13 +51,13 @@ Movement between major locations on the overworld is node-to-node like **Fire Em
 
 ---
 
-# **3. FIELD AREAS — ACTIONS THAT CONSUME TIME**
+# 3. FIELD AREAS — ACTIONS THAT CONSUME TIME
 
 When the player arrives at a field location (Forest, River, Plains, Overgrowth Zone, etc.), they can perform contextual actions.
 
 Each action → time + chance of encounter.
 
-### **Examples**
+### Examples
 
 **Forest of Light**
 
@@ -84,7 +84,7 @@ Each action → time + chance of encounter.
 
 ---
 
-# **4. MONSTER ENCOUNTERS — TIME IMPACT**
+# 4. MONSTER ENCOUNTERS — TIME IMPACT
 
 Combat also consumes time in-world.
 
@@ -98,11 +98,11 @@ This adds tension—farming XP is not free.
 
 ---
 
-# **5. CRAFTING, COOKING, STUDYING — TIME COSTS**
+# 5. CRAFTING, COOKING, STUDYING — TIME COSTS
 
 These are “downtime actions” similar to **Persona’s time system** but on a more granular scale.
 
-### **Examples**
+### Examples
 
 | Action                  | Time Cost  |
 | ----------------------- | ---------- |
@@ -115,7 +115,7 @@ These are “downtime actions” similar to **Persona’s time system** but on a
 
 ---
 
-# **6. PLAYER DECISIONS AFFECT CRYSTAL STRESS**
+# 6. PLAYER DECISIONS AFFECT CRYSTAL STRESS
 
 The Solara Crystal accumulates stress:
 
@@ -135,13 +135,13 @@ Player actions may reduce or slow stress:
 
 ---
 
-# **7. WHY THIS SYSTEM WORKS**
+# 7. WHY THIS SYSTEM WORKS
 
-### **Narrative integration**
+### Narrative integration
 
 Every choice moves the world forward and pushes the protagonist closer to the truth about the religion.
 
-### **Mechanical tension**
+### Mechanical tension
 
 Should you:
 
@@ -150,7 +150,7 @@ Should you:
 * help reduce stress?
 * or ignore duties and risk catastrophe?
 
-### **Replay value**
+### Replay value
 
 Players can approach time differently and experience different consequences.
 
@@ -158,7 +158,7 @@ Players can approach time differently and experience different consequences.
 
 # 🌞 **TEREA CALENDAR SYSTEM**
 
-### **Structure**
+### Structure
 
 * **1 year = 12 months**
 * **1 month = 30 days**
@@ -171,7 +171,7 @@ Players can approach time differently and experience different consequences.
   * **Shadow Season** (Monster activity increases)
   * **Flux Season** (Crystals fluctuate; hybrid races behave differently)
 
-### **Calendar Mechanics**
+### Calendar Mechanics
 
 * Certain actions may vary in cost/time depending on season.
 * Some classes gain or lose effectiveness depending on time of day.
@@ -183,7 +183,7 @@ Players can approach time differently and experience different consequences.
 
 These events happen automatically as the player progresses through the calendar.
 
-### **1. Festivals (Peace-Time Events)**
+### 1. Festivals (Peace-Time Events)
 
 Happen in towns. Increase morale, quests, rewards.
 Examples:
@@ -199,7 +199,7 @@ Examples:
 
 ---
 
-### **2. Monster Waves (Danger Events)**
+### 2. Monster Waves (Danger Events)
 
 Triggered by:
 
@@ -221,7 +221,7 @@ Consequences:
 
 ---
 
-### **3. Political Changes (Story Events)**
+### 3. Political Changes (Story Events)
 
 These shift the world and open new questlines.
 
@@ -244,27 +244,27 @@ Examples:
 
 ---
 
-# 🔥 **TIME-BASED HERO SKILL COOLDOWNS**
+# TIME-BASED HERO SKILL COOLDOWNS
 
 Instead of typical turn-based cooldowns, yours recharge using **world time**, not battle turns.
 
 ### Examples:
 
-### **Radiance Burst**
+### Radiance Burst
 
 * Cooldown: **4 hours of game time**
 * Faster recharge during **day**, slower during **night**
 
-### **Solar Guard Mode**
+### Solar Guard Mode
 
 * Cooldown: **12 hours**
 * Only recharges while **resting** or being inside an illuminated area.
 
-### **Purifying Cleave**
+### Purifying Cleave
 
 * Cooldown resets **at dawn only**, encouraging time planning.
 
-### **Hero’s Oath (Ultimate)**
+### Hero’s Oath (Ultimate)
 
 * Cooldown: **1 month**
 * Can only be used during New Dawn Festivals for full effect.
@@ -282,7 +282,7 @@ Zones evolve naturally as time passes, making the world feel alive and strategic
 
 ---
 
-## **1. Great Desert Island (Umbrakine territory)**
+## 1. Great Desert Island (Umbrakine territory)
 
 * **During Shadow Season:**
 
@@ -300,7 +300,7 @@ Zones evolve naturally as time passes, making the world feel alive and strategic
 
 ---
 
-## **2. Solari Northwest Island**
+## 2. Solari Northwest Island
 
 * **Crystal Stress Levels:**
   0–20%: normal flora, stable monster activity
@@ -316,7 +316,7 @@ Zones evolve naturally as time passes, making the world feel alive and strategic
 
 ---
 
-## **3. Noctari Southeast Island (later arcs)**
+## 3. Noctari Southeast Island (later arcs)
 
 * **Night Cycles:**
 
@@ -332,7 +332,7 @@ Zones evolve naturally as time passes, making the world feel alive and strategic
 
 # 🧭 HOW THIS INTERLOCKS WITH YOUR MECHANICS
 
-### **Movement Costs Time**
+### Movement Costs Time
 
 So time affects:
 
@@ -342,7 +342,7 @@ So time affects:
 * NPC schedules
 * Festivals or political events appearing or disappearing
 
-### **Actions Take Time**
+### Actions Take Time
 
 So every choice progresses world events:
 
@@ -352,7 +352,7 @@ So every choice progresses world events:
 * Fishing → skill’s real-time cooldown ends
 * Talking to NPCs → new month starts
 
-### **Exploration Feels Risky and Alive**
+### Exploration Feels Risky and Alive
 
 Entering a zone at the wrong time can be catastrophic:
 
@@ -361,9 +361,9 @@ Entering a zone at the wrong time can be catastrophic:
 
 ---
 
-# ✅ **Updated Time System (Harmonized With Lifespans & Crystal Cycle)**
+# Updated Time System (Harmonized With Lifespans & Crystal Cycle)
 
-## **1. Core Principle: Time Must Feel Significant Across Races**
+## 1. Core Principle: Time Must Feel Significant Across Races
 
 Because the races have *very different lifespans*, time must scale so that:
 
@@ -372,16 +372,16 @@ Because the races have *very different lifespans*, time must scale so that:
 * **Noctari (350–400 yrs)** → long-term planners
 * **Crystal (500 yrs)** → long generational arc, but still threatened
 
-### **Chosen Conversion Scale**
+### Chosen Conversion Scale
 
 To make both story and gameplay work:
 
-### **🎮 1 day = 1 turn of world time**
+### 1 day = 1 turn of world time
 
-**🎮 1 year = 360 days (12 months × 30 days)**
+**1 year = 360 days (12 months × 30 days)**
 This keeps calculation straightforward.
 
-### **Character Age Progression**
+### Character Age Progression
 
 To ensure players *see aging* but don’t become old too quickly:
 
@@ -397,9 +397,9 @@ This allows:
 
 ---
 
-# ✅ **2. Updated Time Costs for Actions (Adjusted by Race Longevity)**
+# 2. Updated Time Costs for Actions (Adjusted by Race Longevity)
 
-### **A. Town Actions**
+### A. Town Actions
 
 Solari live short lives → town life should feel busy, efficient.
 Noctari are long-lived → more leisure by nature.
@@ -407,7 +407,7 @@ Umbrakine → in-between.
 
 But for gameplay fairness, **the player’s chosen race modifies time cost**:
 
-### **Base Town Action Costs**
+### Base Town Action Costs
 
 | Town Action  | Base Time | Solari Adjust | Noctari Adjust | Umbrakine Adjust |
 | ------------ | --------- | ------------- | -------------- | ---------------- |
@@ -424,7 +424,7 @@ Umbrakine are balanced.
 
 ---
 
-### **B. Overworld Travel**
+### B. Overworld Travel
 
 Because the world is huge, travel time governs pacing.
 
@@ -444,7 +444,7 @@ Because the world is huge, travel time governs pacing.
 
 ---
 
-### **C. Wilderness Actions**
+### C. Wilderness Actions
 
 | Action           | Time Cost          |
 | ---------------- | ------------------ |
@@ -457,19 +457,19 @@ Each action has a **monster encounter probability** tied to time.
 
 ---
 
-# ✅ **3. Calendar & Seasonal Integration**
+# 3. Calendar & Seasonal Integration
 
-### **Calendar**
+### Calendar
 
 * 12 months
 * 4 seasons
 * 30 days per month
 
-### **Crystal Stress Scaling**
+### Crystal Stress Scaling
 
 Because crystals implode every **500 years**, time should matter.
 
-### **Every in-game week → +0.1% crystal stress**
+### Every in-game week → +0.1% crystal stress
 
 If no intervention occurs:
 
@@ -482,9 +482,9 @@ Hybrid help reduces **rate**, not **stress**.
 
 ---
 
-# ✅ **4. Time-Based World Transformations**
+# 4. Time-Based World Transformations
 
-### **Zone Changes Over Years**
+### Zone Changes Over Years
 
 * Forests shift boundaries each decade
 * Desert expands slowly as stress rises
@@ -495,7 +495,7 @@ Hybrid help reduces **rate**, not **stress**.
 
 ---
 
-# ✅ **5. Skill Cooldowns (In-world Time)**
+# 5. Skill Cooldowns (In-world Time)
 
 Unique JRPG mechanic: skills consume **time**, not just MP.
 
@@ -512,9 +512,9 @@ This reinforces the “time is a resource” theme.
 
 ---
 
-# ✅ **6. Narrative Harmony With Lifespans**
+# 6. Narrative Harmony With Lifespans
 
-### **Why time matters differently by race**
+### Why time matters differently by race
 
 * Solari: **Life is short** → urgency, heroism, fear of wasted time
 * Umbrakine: **Steady lives** → more cautious, slow buildup

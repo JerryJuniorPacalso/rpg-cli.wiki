@@ -1,4 +1,4 @@
-# ⭐ **THE TEREAN ENERGY ARCHITECTURE (Magic System)**
+# THE TEREAN ENERGY ARCHITECTURE (Magic System)
 
 ### *How the people of Terea harness, control, manipulate, and survive crystal power*
 
@@ -13,23 +13,23 @@ Every spell, ability, and racial power is a manipulation of these three energy m
 
 ---
 
-# 🧬 **1. The Three Energies of Terea**
+# 1. The Three Energies of Terea
 
-## ⭐ **A. Order (Light Energy – Solari aligned)**
+## A. Order (Light Energy – Solari aligned)
 
 * Creates structure
 * Strengthens form
 * Produces heat, illumination, solid-light constructs
 * Used for healing, shields, hard-light weapons, and radiant attacks
 
-## 🌑 **B. Entropy (Shadow Energy – Noctari aligned)**
+## B. Entropy (Shadow Energy – Noctari aligned)
 
 * Breaks structure
 * Absorbs or redirects energy
 * Produces cold, distortion, intangibility, and shadow manipulation
 * Used for stealth, debuffs, decay, phasing, entropy bursts
 
-## ⚖️ **C. Life Force (Bioenergy – All races)**
+## C. Life Force (Bioenergy – All races)
 
 * The energy of living systems
 * Provides stability, growth, consciousness
@@ -38,7 +38,7 @@ Every spell, ability, and racial power is a manipulation of these three energy m
 
 ---
 
-# 🌀 **2. How Tereans Harness Energy (Core Methods)**
+# 2. How Tereans Harness Energy (Core Methods)
 
 There are **four universal modes** of interacting with crystal energy.
 
@@ -155,7 +155,7 @@ This is not reversible.
 
 # 🌐 **3. Racial Magic Specializations (What Each Race Can or Cannot Do)**
 
-# ⭐ **Solari**
+# Solari
 
 * Specialize in **Order manipulation**
 * Natural attunement to Solari roots
@@ -177,7 +177,7 @@ This is not reversible.
 
 ---
 
-# 🌑 **Noctari**
+# Noctari
 
 * Specialize in **Entropy regulation**
 * Natural affinity to crystal networks
@@ -197,7 +197,7 @@ This is not reversible.
 
 ---
 
-# ⚖️ **Umbrakine**
+# Umbrakine
 
 A hybrid race with micro-circuitry for both energy types.
 
@@ -214,7 +214,7 @@ They cannot:
 
 ---
 
-# ⚡ **4. Why Magic Doesn't Destroy the Crystals**
+# 4. Why Magic Doesn't Destroy the Crystals
 
 Using magic **correctly** never harms a crystal.
 Only **draining** crystal energy increases stress.
@@ -226,13 +226,13 @@ Only **draining** crystal energy increases stress.
 
 ---
 
-# 🧩 **5. How Crystals Are Maintained Using Magic**
+# 5. How Crystals Are Maintained Using Magic
 
 Here is the clean breakdown:
 
 ---
 
-## ⭐ **Solari Crystal Maintenance**
+## Solari Crystal Maintenance
 
 Performed by:
 
@@ -253,7 +253,7 @@ Performed by:
 
 ---
 
-## 🌑 **Noctis Crystal Maintenance**
+## Noctis Crystal Maintenance
 
 Performed by:
 
@@ -274,7 +274,7 @@ Performed by:
 
 ---
 
-## 💀 **Life-Force Stabilization (All Crystals)**
+## Life-Force Stabilization (All Crystals)
 
 Anyone can perform this, but it's dangerous.
 
@@ -290,7 +290,7 @@ This is the **emergency brake** of your magic system.
 
 ---
 
-# 🔥 **6. Magical Corruption & Mutations**
+# 6. Magical Corruption & Mutations
 
 Since we already built the mutation system earlier, this connects directly:
 
@@ -303,7 +303,7 @@ Magic becomes **dangerous** when energy exceeds the body’s AVS capacity.
 
 ---
 
-# 📘 **7. Final Summary — The Complete Magic System**
+# 7. Final Summary — The Complete Magic System
 
 **Magic = manipulation of Order (light), Entropy (shadow), and Life Force (bioenergy).**
 
@@ -330,20 +330,20 @@ Crystal use AND magic use are tightly integrated into your world’s biology, hi
 
 ---
 
-# ✅ **How Energy Shields Make Sense in Terea**
+# How Energy Shields Make Sense in Terea
 
-## **1. Two Types of Energy Expression**
+## 1. Two Types of Energy Expression
 
 In Terea, energy taken from crystals can be expressed in **two distinct modes**:
 
-### **A. *Coherent Expression***
+### A. *Coherent Expression*
 
 * Energy is tightly aligned, focused, and directional.
 * Behaves like a **laser**, **beam**, **slash**, or **projectile**.
 * Requires deliberate mental shaping.
 * Used for attack, cutting, bursts, or long-range projection.
 
-### **B. *Diffuse Expression***
+### B. *Diffuse Expression*
 
 * Energy is randomized, scattered, and omni-directional.
 * Doesn’t leave the body as a tight beam.
@@ -354,7 +354,7 @@ In Terea, energy taken from crystals can be expressed in **two distinct modes**:
 
 ---
 
-# ✅ **2. Why Diffuse Energy Makes Shields Instead of Beams**
+# 2. Why Diffuse Energy Makes Shields Instead of Beams
 
 Energy beams require *alignment* — like light focused through a lens.
 
@@ -362,7 +362,7 @@ Energy shields require *de-alignment* — like fog, mist, or static electricity 
 
 Here’s how it works:
 
-### **For a beam:**
+### For a beam:
 
 1. User channels energy in a straight-line flow.
 2. They align energy particles into a high-coherence stream.
@@ -372,7 +372,7 @@ Here’s how it works:
 
 ---
 
-### **For a shield:**
+### For a shield:
 
 1. User redirects the energy outward evenly across their skin.
 2. They deliberately **scramble** coherence using willpower or technique.
@@ -389,11 +389,11 @@ Both use the same underlying energy — only shaped differently.
 
 ---
 
-# ✅ **3. What Determines the Shape?**
+# 3. What Determines the Shape?
 
 Three things:
 
-## **A. Intent (Mental Blueprint)**
+## A. Intent (Mental Blueprint)
 
 Tereans have a kind of **neural resonance** with crystal energy.
 They *imprint* their intent onto the energy before releasing it.
@@ -401,7 +401,7 @@ They *imprint* their intent onto the energy before releasing it.
 * *Aggressive intent = coherent shape = beam*
 * *Defensive intent = diffuse shape = shield*
 
-## **B. Body Pathways (Channels)**
+## B. Body Pathways (Channels)
 
 Energy travels through **meridian-like channels** adapted through training.
 
@@ -410,7 +410,7 @@ Energy travels through **meridian-like channels** adapted through training.
 
 Opening the wrong ones leads to accidents, burns, or misfires.
 
-## **C. Internal Crystallization**
+## C. Internal Crystallization
 
 Long-term usage causes micro-crystal growth in the nervous system:
 
@@ -425,7 +425,7 @@ These microscopic structures help shape energy naturally:
 
 ---
 
-# ✅ **4. Why Shields Don’t Become Beams Accidentally**
+# 4. Why Shields Don’t Become Beams Accidentally
 
 Because to make a beam, users need to:
 
@@ -441,7 +441,7 @@ It is harder to accidentally shoot a beam than to generate a protective bubble.
 
 ---
 
-# ✅ **5. Why Shields Don’t Just Blow People Back**
+# 5. Why Shields Don’t Just Blow People Back
 
 When energy leaves the body in a diffuse manner:
 
@@ -459,17 +459,17 @@ This creates a barrier without turning into a concussive blast.
 
 ---
 
-# ✅ **6. Why This Fits the Crystal Stress System**
+# 6. Why This Fits the Crystal Stress System
 
 Using coherent vs. diffuse energy affects stress differently:
 
-### **Coherent (Beams)**
+### Coherent (Beams)
 
 * Pulls large chunks of energy at once
 * Creates high instantaneous stress on the crystal
 * Risky when overused
 
-### **Diffuse (Shields)**
+### Diffuse (Shields)
 
 * Pulls small, steady energy
 * Over time still adds stress, but in gentler increments
@@ -479,7 +479,7 @@ This differentiates combat magic from defensive / ritual magic.
 
 ---
 
-# ⭐ **Final Summary**
+# Final Summary
 
 An **energy shield** makes perfect sense because:
 

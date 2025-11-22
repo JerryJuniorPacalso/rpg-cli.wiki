@@ -4,13 +4,13 @@
 
 | Purpose                             | Repo Markdown | GitHub Wiki |
 | ----------------------------------- | ------------- | ----------- |
-| Technical docs tied to code         | ✅ Yes        | ❌ No       |
-| Architecture decisions              | ✅ Yes        | Optional    |
-| Tutorials for players               | ❌ No         | ✅ Yes      |
-| Long documents / narrative content  | ❌ No         | ✅ Yes      |
 | Team-internal design notes          | Optional      | Optional    |
-| Release-specific documentation      | ✅ Yes        | ❌ No       |
-| Public-facing general documentation | Optional      | ✅ Yes      |
+| Technical docs tied to code         | Yes           | No          |
+| Architecture decisions              | Yes           | Optional    |
+| Tutorials for players               | No            | Yes         |
+| Long documents / narrative content  | No            | Yes         |
+| Release-specific documentation      | Yes           | No          |
+| Public-facing general documentation | Optional      | Yes         |
 
 
 ## Sequence Diagram Guide
