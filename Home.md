@@ -38,5 +38,6 @@ This is an index of all Markdown content in this wiki. Each entry links to the f
 ## Tools & contributor guidance
 
 - [.github/copilot-instructions.md](.github/copilot-instructions.md): Contributor and AI agent guidance; includes key files and directory format notes.
+- [development/Development-Guide.md](development/Development-Guide.md): Branching strategy (feature/tech), status flow, merge progression, PR checklist.
 
 ---
